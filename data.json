@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T23:37:47Z",
+ "generatedAt": "2026-12-05T09:37:40Z",
  "companies": [
   {
    "id": "ibk",
@@ -183,7 +183,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-04T22:45:23Z",
+   "lastUpdated": "2026-12-05T08:45:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -239,7 +239,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-04T22:45:23Z",
+   "lastUpdated": "2026-12-05T08:45:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,7 +295,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-04T22:45:23Z",
+   "lastUpdated": "2026-12-05T08:45:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -345,7 +345,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-04T22:45:23Z",
+   "lastUpdated": "2026-12-05T08:45:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -401,7 +401,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-04T22:45:23Z",
+   "lastUpdated": "2026-12-05T08:45:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,7 +457,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-04T22:45:23Z",
+   "lastUpdated": "2026-12-05T08:45:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -507,11 +507,24 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-04T22:45:23Z",
+   "lastUpdated": "2026-12-05T08:45:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-05T08:45:31Z",
+   "company": "kb-bank",
+   "date": "2026-12-05",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "아주경제",
+   "summary": "11일까지 KB스타뱅킹 고객 대상 '2027 KB국민은행X민음사 행운 꾸러미' 이벤트를 진행합니다. 모바일 신분증 등록 특별미션 또는 일반미션 5개 중 4개 수행 후 응모하며 총 5000명을 추첨합니다.",
+   "title": "KB국민은행, 민음사와 한정판 다이어리 5000명 증정 이벤트",
+   "type": "news",
+   "url": "https://www.ajunews.com/view/20261205150803821",
+   "_id": "n-20261205-kb-minumsa-diary"
+  },
   {
    "addedAt": "2026-12-04T22:45:23Z",
    "company": "nh-bank",
@@ -537,6 +550,32 @@
    "type": "news",
    "url": "https://sentv.co.kr/article/view/sentv202612040127",
    "_id": "n-20261204-ibk-innovation-fund-3750"
+  },
+  {
+   "addedAt": "2026-12-05T08:45:31Z",
+   "company": "kb-bank",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "뉴스핌",
+   "summary": "9월 기준 4대 은행 행장 추천위원 18명 중 17명(94.4%)이 사외이사입니다. 금감원 점검 결과 2024~2025년 교체된 사외이사 30명 중 평가 결과를 이유로 교체된 사례는 없었다고 보도됐습니다.",
+   "title": "4대 은행장 승계절차 개편 첫발…임추위 역할 구체화·독립성 확보 과제",
+   "type": "news",
+   "url": "https://www.newspim.com/news/view/20261204000865",
+   "_id": "n-20261204-kb-ceo-succession-reform"
+  },
+  {
+   "addedAt": "2026-12-05T08:45:31Z",
+   "company": "kb-bank",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "전사",
+   "source": "아이뉴스24",
+   "summary": "서기원 부행장이 차기 KB국민은행장 후보로 추천됐으며, AI로 반복 업무를 자동화하는 등 AI·디지털 기반 경영 혁신에 속도를 낼 것으로 전망됐습니다(기사 분석).",
+   "title": "4대 은행 차기 리더 2027 성장 공식…KB는 AI·디지털 경영 혁신 전망",
+   "type": "news",
+   "url": "https://inews24.com/view/2034035",
+   "_id": "n-20261204-kb-next-ceo-strategy"
   },
   {
    "addedAt": "2026-12-04T22:45:23Z",
@@ -565,6 +604,19 @@
    "_id": "n-20261204-pi-palm-refinery-db"
   },
   {
+   "addedAt": "2026-12-05T08:45:31Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "뉴스핌",
+   "summary": "신한금융은 3일 김정남 신한펀드파트너스 사장을 차기 신한은행장 후보로 추천했습니다. 4대 은행 행장 추천위원 18명 중 17명(94.4%)이 사외이사로, 임추위 역할 구체화와 독립성 확보가 과제로 제시됐습니다.",
+   "title": "4대 은행장 승계절차 개편 첫발…임추위 역할 구체화·독립성 확보 과제",
+   "type": "news",
+   "url": "https://www.newspim.com/news/view/20261204000865",
+   "_id": "n-20261204-sh-ceo-succession-reform"
+  },
+  {
    "addedAt": "2026-12-04T08:45:36Z",
    "company": "shinhan-bank",
    "date": "2026-12-04",
@@ -576,6 +628,32 @@
    "type": "news",
    "url": "https://www.fnnews.com/news/202612040927216340",
    "_id": "n-20261204-sh-kim-corp-nonint"
+  },
+  {
+   "addedAt": "2026-12-05T08:45:31Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "기업금융",
+   "source": "아이뉴스24",
+   "summary": "김정남 후보가 이끈 신한펀드파트너스 수탁고는 2026년 6월 말 1173조9160억원으로 2024년 말 대비 138.6% 늘었습니다. 기업금융을 매개로 자본시장 접점과 수수료 수익원을 넓힐 것으로 전망됐습니다(기사 분석).",
+   "title": "차기 신한은행장, 기업금융 매개로 자본시장 접점 확대 전망",
+   "type": "news",
+   "url": "https://inews24.com/view/2034035",
+   "_id": "n-20261204-sh-next-ceo-strategy"
+  },
+  {
+   "addedAt": "2026-12-05T08:45:31Z",
+   "company": "woori-bank",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "기업금융",
+   "source": "아이뉴스24",
+   "summary": "우리은행 CET1 비율은 2026년 9월 말 15.8%로 2024년 말 13.05% 대비 2.75%p 상승했습니다. 연임한 정진완 행장은 확보한 자본 여력을 기업금융 영업 성과로 연결하는 데 주력할 것으로 전망됐습니다(기사 분석).",
+   "title": "정진완 행장 연임 우리은행, 확충한 자본으로 기업금융 확대 전망",
+   "type": "news",
+   "url": "https://inews24.com/view/2034035",
+   "_id": "n-20261204-woori-next-ceo-strategy"
   },
   {
    "addedAt": "2026-12-04T08:45:36Z",
