@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:37:40Z",
+ "generatedAt": "2026-12-05T23:37:37Z",
  "companies": [
   {
    "id": "ibk",
@@ -183,7 +183,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-05T08:45:31Z",
+   "lastUpdated": "2026-12-05T22:45:27Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -239,7 +239,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-05T08:45:31Z",
+   "lastUpdated": "2026-12-05T22:45:27Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,7 +295,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-05T08:45:31Z",
+   "lastUpdated": "2026-12-05T22:45:27Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -345,7 +345,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-05T08:45:31Z",
+   "lastUpdated": "2026-12-05T22:45:27Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -401,7 +401,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-05T08:45:31Z",
+   "lastUpdated": "2026-12-05T22:45:27Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,7 +457,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-05T08:45:31Z",
+   "lastUpdated": "2026-12-05T22:45:27Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -507,7 +507,7 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-05T08:45:31Z",
+   "lastUpdated": "2026-12-05T22:45:27Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
@@ -552,6 +552,19 @@
    "_id": "n-20261204-ibk-innovation-fund-3750"
   },
   {
+   "addedAt": "2026-12-05T22:45:27Z",
+   "company": "kb-bank",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "전사",
+   "source": "글로벌경제신문",
+   "summary": "우리은행을 제외한 4대 은행 3곳이 수장을 교체합니다. 4대 은행 3분기 누적 당기순이익은 13조1599억원(전년 동기 대비 약 8.3% 증가)이며, KB국민은행이 3조7599억원으로 가장 많았고 신한 3조6837억원, 하나 3조3157억원, 우리 2조4006억원 순이었습니다.",
+   "title": "4대 은행장 중 3명 교체…키워드는 '비은행·젊은 피', 국민은행 누적 순익 1위",
+   "type": "news",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889516",
+   "_id": "n-20261204-kb-big4-ceo-profit"
+  },
+  {
    "addedAt": "2026-12-05T08:45:31Z",
    "company": "kb-bank",
    "date": "2026-12-04",
@@ -589,6 +602,19 @@
    "type": "news",
    "url": "https://www.joongangenews.com/news/articleView.html?idxno=568961",
    "_id": "n-20261204-knia-chair-fsc-delay"
+  },
+  {
+   "addedAt": "2026-12-05T22:45:27Z",
+   "company": "posco-intl",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "철강",
+   "source": "파이낸셜뉴스(뉴스1)",
+   "summary": "정부가 11월 30일 중국산 H형강 덤핑방지관세와 수출가격 인상약속을 5년 연장했고, 12월 1일부터 중국산 특수강 봉강에 25.08~27.96% 잠정 덤핑방지관세를 부과했습니다. 중국산 H형강 수입량은 2014년 73만 7428톤에서 지난해 4만 5292톤으로 93.9% 감소했습니다.",
+   "title": "中 H형강 반덤핑 5년 연장·특수강 봉강 최대 27.96% 잠정관세…국내 철강 '안도'",
+   "type": "news",
+   "url": "https://www.fnnews.com/news/202612040715262069",
+   "_id": "n-20261204-pi-china-steel-ad"
   },
   {
    "addedAt": "2026-12-04T08:45:36Z",
@@ -641,6 +667,19 @@
    "type": "news",
    "url": "https://inews24.com/view/2034035",
    "_id": "n-20261204-sh-next-ceo-strategy"
+  },
+  {
+   "addedAt": "2026-12-05T22:45:27Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-04",
+   "important": false,
+   "segment": "전사",
+   "source": "월요신문",
+   "summary": "신한금융과 하나금융이 부행장 승진 대신 비은행 계열사 CEO를 차기 은행장으로 발탁했습니다. 김정남 신한은행장 내정자(1968년생)는 신한펀드파트너스 재임 중 수탁고 1000조원 돌파를 이끈 인물로 소개됐습니다.",
+   "title": "신한·하나, 비은행 계열사 '검증된 CEO'를 차기 행장으로…인선 공식 변화",
+   "type": "news",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321538",
+   "_id": "n-20261204-sh-proven-ceo"
   },
   {
    "addedAt": "2026-12-05T08:45:31Z",
@@ -836,6 +875,19 @@
    "type": "news",
    "url": "https://www.newspim.com/news/view/20261203001070",
    "_id": "n-20261203-woori-climate-rnd-bank"
+  },
+  {
+   "addedAt": "2026-12-05T22:45:27Z",
+   "company": "woori-bank",
+   "date": "2026-12-03",
+   "important": false,
+   "segment": "전사",
+   "source": "서울파이낸스",
+   "summary": "4대 금융이 차기 은행장 인선에서 서로 다른 전략을 택한 가운데 우리금융은 정진완 행장을 1년 연임시켰습니다. 우리은행 3분기 순이익은 1조276억원, 9월 말 기업대출 잔액은 약 156조5000억원으로 4대 은행 중 가장 적어 기업금융 확대가 과제로 꼽혔습니다.",
+   "title": "은행장 '4社 4色'…우리은행은 정진완 행장 1년 연임으로 '안정' 선택",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644863",
+   "_id": "n-20261203-woori-four-colors"
   },
   {
    "addedAt": "2026-12-02T22:45:59Z",
