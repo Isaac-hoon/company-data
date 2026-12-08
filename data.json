@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-07T23:37:37Z",
+ "generatedAt": "2026-12-08T09:37:42Z",
  "companies": [
   {
-   "id": "ibk",
-   "name": "IBK기업은행",
-   "group": "금융권",
-   "order": 14,
+   "id": "posco-intl",
+   "name": "포스코인터내셔널",
+   "group": "종합상사",
+   "order": 1,
    "segments": [
     "전사",
-    "중소기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "정책금융·건전성"
+    "철강",
+    "모빌리티",
+    "에너지",
+    "소재·희토류",
+    "식량·팜"
    ],
    "theme": {
-    "ground": "#EEF3FA",
-    "hdr": "#0B5BAA"
+    "ground": "#EDF4F9",
+    "hdr": "#0A7FC2"
    }
   },
   {
@@ -38,21 +38,21 @@
    }
   },
   {
-   "id": "knia",
-   "name": "손해보험협회",
-   "group": "보험·협회",
-   "order": 21,
+   "id": "shinhan-bank",
+   "name": "신한은행",
+   "group": "금융권",
+   "order": 12,
    "segments": [
     "전사",
-    "손해보험 산업",
-    "제도·감독",
-    "소비자보호",
-    "보험사기·안전",
-    "디지털·데이터"
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제"
    ],
    "theme": {
-    "ground": "#EEF1F6",
-    "hdr": "#1F3A6B"
+    "ground": "#EEF2FD",
+    "hdr": "#0046FF"
    }
   },
   {
@@ -75,39 +75,21 @@
    }
   },
   {
-   "id": "posco-intl",
-   "name": "포스코인터내셔널",
-   "group": "종합상사",
-   "order": 1,
-   "segments": [
-    "전사",
-    "철강",
-    "모빌리티",
-    "에너지",
-    "소재·희토류",
-    "식량·팜"
-   ],
-   "theme": {
-    "ground": "#EDF4F9",
-    "hdr": "#0A7FC2"
-   }
-  },
-  {
-   "id": "shinhan-bank",
-   "name": "신한은행",
+   "id": "ibk",
+   "name": "IBK기업은행",
    "group": "금융권",
-   "order": 12,
+   "order": 14,
    "segments": [
     "전사",
-    "기업금융",
+    "중소기업금융",
     "가계·리테일",
     "글로벌",
     "디지털·AI",
-    "건전성·규제"
+    "정책금융·건전성"
    ],
    "theme": {
-    "ground": "#EEF2FD",
-    "hdr": "#0046FF"
+    "ground": "#EEF3FA",
+    "hdr": "#0B5BAA"
    }
   },
   {
@@ -127,119 +109,181 @@
     "ground": "#EDF5FB",
     "hdr": "#0A82C8"
    }
+  },
+  {
+   "id": "knia",
+   "name": "손해보험협회",
+   "group": "보험·협회",
+   "order": 21,
+   "segments": [
+    "전사",
+    "손해보험 산업",
+    "제도·감독",
+    "소비자보호",
+    "보험사기·안전",
+    "디지털·데이터"
+   ],
+   "theme": {
+    "ground": "#EEF1F6",
+    "hdr": "#1F3A6B"
+   }
   }
  ],
  "meta": {
-  "ibk": {
-   "headline": "IBK기업은행은 12월 7일 KDB생명 인수를 경쟁력 강화 방안 중 하나로 검토 중이나 확정된 사항은 없다고 공시했습니다(알파경제 12/7). 3분기 은행 별도 분기 최대 순이익(8011억원)에도 누적 연결 순이익은 2조2141억원으로 2% 줄어 비은행 포트폴리오 보강이 화두입니다.",
-   "headnote": "정책금융 공급 확대와 건전성·내부통제 강화를 함께 이뤄내는 방법이 지원자에게 던져진 핵심 화두입니다.",
+  "shinhan-bank": {
+   "headline": "김정남 차기 신한은행장 후보는 12월 4일 기업금융·비이자이익 확대와 정보보호 투자(내년 약 1150억원, 3년 3300억원)를 첫 메시지로 내놨습니다(파이낸셜뉴스 12/4). 신한은행 3분기 누적 순이익은 3조6837억원(전년 동기 대비 9.8% 증가)입니다.",
+   "headnote": "이자이익 기반 실적은 견조하지만 NIM 조정·가계대출 총량 관리 속에서 기업대출 중심의 '생산적 금융'과 AI·디지털자산 혁신, 그리고 정보보호·신뢰 회복이 동시에 과제인 시점이다.",
    "keyNumbers": [
     {
-     "label": "3분기 연결 순이익",
-     "source": "SBS Biz 10/26",
-     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
-     "value": "7712억원 (전년 동기 대비 +2.7%)"
+     "label": "신한은행 2026년 3분기 순이익",
+     "source": "바이라인네트워크 10/27",
+     "url": "https://byline.network/2026/10/1027-6",
+     "value": "1조2252억원 (전분기 대비 5.9%↓)"
     },
     {
-     "label": "3분기 누적 연결 순이익",
-     "source": "SBS Biz 10/26",
-     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
-     "value": "2조2141억원 (전년 동기 대비 -2%)"
+     "label": "신한은행 3분기 누적 순이익",
+     "source": "바이라인네트워크 10/27",
+     "url": "https://byline.network/2026/10/1027-6",
+     "value": "3조6837억원 (전년 동기 대비 9.8%↑)"
     },
     {
-     "label": "3분기 NIM",
-     "source": "SBS Biz 10/26",
-     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
-     "value": "1.61% (전 분기 대비 +0.02%p)"
+     "label": "신한금융 3분기 누적 순이익",
+     "source": "MTN 10/27",
+     "url": "https://news.mtn.co.kr/article/2026102714100040016",
+     "value": "5조274억원 (전년 동기 대비 12.7%↑)"
     },
     {
-     "label": "3분기 말 총 연체율",
-     "source": "세계일보 10/27",
-     "url": "https://www.segye.com/newsView/20261027502622",
-     "value": "1.04% (2분기 말 0.94%)"
+     "label": "은행 NIM (3분기)",
+     "source": "MTN 10/27",
+     "url": "https://news.mtn.co.kr/article/2026102714100040016",
+     "value": "1.58% (전분기 대비 0.03%p↓)"
     },
     {
-     "label": "중소기업대출 잔액·점유율",
-     "source": "SBS Biz 10/26",
-     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
-     "value": "272조원 · 24.5%"
+     "label": "신한은행 연체율 / 고정이하여신비율",
+     "source": "바이라인네트워크 10/27",
+     "url": "https://byline.network/2026/10/1027-6",
+     "value": "0.29% / 0.29%"
     },
     {
-     "label": "고정이하여신비율",
-     "source": "스마트투데이 10/26",
-     "url": "https://www.smarttoday.co.kr/ko-kr/articles/113139",
-     "value": "1.31%"
+     "label": "그룹 CET1 비율 (9월 말)",
+     "source": "MTN 10/27",
+     "url": "https://news.mtn.co.kr/article/2026102714100040016",
+     "value": "13.62% (전분기 대비 0.12%p↑)"
     },
     {
-     "label": "대손비용률(누적)",
-     "source": "딜사이트 10/26",
-     "url": "https://dealsite.co.kr/articles/171362",
-     "value": "0.53% (전년 동기 대비 +0.09%p)"
+     "label": "그룹 ROE (3분기 누적 연환산)",
+     "source": "허프포스트코리아 10/27",
+     "url": "https://www.huffingtonpost.kr/article/261577",
+     "value": "11.9%"
     },
     {
-     "label": "연결 CET1비율",
-     "source": "블로터 10/26",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=676735",
-     "value": "11.48%"
+     "label": "그룹 대손비용률 (누적)",
+     "source": "허프포스트코리아 10/27",
+     "url": "https://www.huffingtonpost.kr/article/261577",
+     "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-07T22:45:22Z",
+   "lastUpdated": "2026-12-08T08:45:21Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
-  "kb-bank": {
-   "headline": "KB금융 대추위가 11월 30일 서기원 경영기획그룹대표 부행장(1972년생)을 차기 국민은행장 후보로 추천했습니다(파이낸셜뉴스·이투데이 11/30). 이재근 회장 취임 후 첫 주요 계열사 CEO 인사로, 12월 행추위 심사와 주총을 거쳐 2027년 1월부터 2년 임기가 확정됩니다.",
-   "headnote": "기업대출 중심 성장(생산적 금융)과 AI 전환을 추진하면서 ELS 제재 마무리 이후 소비자 신뢰·정보보호 강화가 핵심 과제로 부각된 시점입니다.",
+  "nh-bank": {
+   "headline": "NH농협은행은 2027년 경영전략 비전을 '초지능·초금융·초격차'로 정하고(이투데이 11/29), 11월 30일 은행권 최초로 기업뱅킹에 생성형 AI 에이전트를 도입했습니다. 3분기 누적 순이익은 1조7523억원(10.9%↑)이며 연말 행장 인선이 진행 중입니다.",
+   "headnote": "생산적 금융 확대 속 건전성·내부통제를 지키면서 농업 환원과 AI 전환을 함께 해낼 인재인지가 핵심 화두입니다.",
    "keyNumbers": [
     {
-     "label": "KB금융 2026년 3분기 누적 순이익",
-     "source": "SBS Biz 10/29",
-     "url": "https://biz.sbs.co.kr/amp/article/20000343022",
-     "value": "5조7,921억원 (전년 대비 +13.1%, 역대 최대)"
+     "label": "농협은행 3분기 누적 당기순이익",
+     "source": "토요경제 10/28",
+     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
+     "value": "1조7523억원 (전년比 +10.9%)"
     },
     {
-     "label": "KB금융 2026년 3분기 순이익",
-     "source": "SBS Biz 10/29",
-     "url": "https://biz.sbs.co.kr/amp/article/20000343022",
-     "value": "1조9,075억원 (전년 대비 +13.1%, 전분기 대비 -4.3%)"
+     "label": "농협금융지주 3분기 누적 순이익",
+     "source": "비즈워치 10/28",
+     "url": "https://news.bizwatch.co.kr/article/finance/2026/10/28/0037",
+     "value": "2조5278억원 (전년比 +11.9%)"
     },
     {
-     "label": "국민은행 3분기 누적 순이익 (잠정, 정정 전)",
-     "source": "시대 10/29",
-     "url": "https://www.sidae.com/article/2026102913400047529",
-     "value": "3조5,763억원 (전년 대비 +6.3%)"
+     "label": "농업지원사업비(농협금융, 3분기 말)",
+     "source": "비즈워치 10/28",
+     "url": "https://news.bizwatch.co.kr/article/finance/2026/10/28/0037",
+     "value": "5198억원 (전년比 +6.6%)"
     },
     {
-     "label": "국민은행 3분기 순이익 (잠정, 정정 전)",
-     "source": "시대 10/29",
-     "url": "https://www.sidae.com/article/2026102913400047529",
-     "value": "1조3,509억원 (전분기 대비 +20.1%)"
+     "label": "농협은행 누적 NIM(카드 포함)",
+     "source": "토요경제 10/28",
+     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
+     "value": "1.71%"
     },
     {
-     "label": "국민은행 3분기 누적 순이익 (ELS 환입 반영 정정 공시 후)",
-     "source": "MTN 11/11",
-     "url": "https://news.mtn.co.kr/article/2026111118004298643",
-     "value": "3조7,484억원"
+     "label": "농협은행 연체율 / 고정이하여신비율(9월 말)",
+     "source": "토요경제 10/28",
+     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
+     "value": "0.54% / 0.53%"
     },
     {
-     "label": "국민은행 NIM (3분기)",
-     "source": "바이라인네트워크 10/29",
-     "url": "https://byline.network/2026/10/1029-3/",
-     "value": "1.72% (전분기 대비 -0.02%p)"
+     "label": "농협은행 보통주자본비율 / ROE",
+     "source": "토요경제 10/28",
+     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
+     "value": "15.89% / 8.74%"
     },
     {
-     "label": "KB금융 CET1 비율 (9월 말)",
-     "source": "바이라인네트워크 10/29",
-     "url": "https://byline.network/2026/10/1029-3/",
-     "value": "13.80% (BIS비율 16.02%)"
-    },
-    {
-     "label": "국민은행 중소기업 연체율 (9월 말)",
-     "source": "토요경제 11/3",
-     "url": "https://sateconomy.co.kr/news/view/1065587185387715",
-     "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
+     "label": "2026년 6급 신규직원 채용 인원",
+     "source": "스마트투데이 10/2",
+     "url": "https://www.smarttoday.co.kr/ko-kr/articles/112263",
+     "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-07T22:45:22Z",
+   "lastUpdated": "2026-12-08T08:45:21Z",
+   "schedule": "매일 07:45·17:45 자동 수집"
+  },
+  "woori-bank": {
+   "headline": "우리은행은 3분기 분기 기준 역대 최대인 1조276억원의 순이익을 내며 상반기 부진을 만회했고, 정진완 행장은 1년 연임이 결정됐습니다. 그룹 CET1 13.8%로 자본 여력이 커진 가운데 NIM 하락과 경쟁은행과의 이익 격차 축소가 남은 과제입니다.",
+   "headnote": "글로벌 부문 지원자에게는 인도네시아·캄보디아 법인 정상화와 싱가포르 지역본부·역외 원화거래 등 새 성장축을 함께 설명할 수 있는지가 핵심 화두입니다.",
+   "keyNumbers": [
+    {
+     "label": "우리금융 3분기 당기순이익",
+     "source": "바이라인네트워크 10/25",
+     "url": "https://byline.network/2026/10/1023-14/",
+     "value": "1조492억원 (두 분기 연속 1조원)"
+    },
+    {
+     "label": "우리은행 3분기 순이익 / 누적",
+     "source": "바이라인네트워크 10/25",
+     "url": "https://byline.network/2026/10/1023-14/",
+     "value": "1조276억원 / 2조4006억원"
+    },
+    {
+     "label": "그룹 CET1비율(3분기 말, 잠정)",
+     "source": "딜사이트 10/23",
+     "url": "https://dealsite.co.kr/articles/171273",
+     "value": "13.8% (실질 13.95%)"
+    },
+    {
+     "label": "우리은행 3분기 NIM",
+     "source": "한국금융신문 10/26",
+     "url": "https://www.fntimes.com/html/view.php?ud=2026102322031740271b5a221379_18",
+     "value": "1.43% (전분기比 약 7bp↓)"
+    },
+    {
+     "label": "우리은행 대기업여신(9월 말)",
+     "source": "한국금융신문 10/26",
+     "url": "https://www.fntimes.com/html/view.php?ud=2026102322031740271b5a221379_18",
+     "value": "63조7336억원 (19.4%↑)"
+    },
+    {
+     "label": "우리은행 연체율(3분기 말)",
+     "source": "허프포스트코리아 11/2",
+     "url": "https://www.huffingtonpost.kr/article/261729",
+     "value": "0.46% (전분기比 0.03%p↑)"
+    },
+    {
+     "label": "미래동반성장프로젝트 1년 공급액",
+     "source": "경북매일 10/21",
+     "url": "https://kbmaeil.com/article/20261021500431",
+     "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
+    }
+   ],
+   "lastUpdated": "2026-12-08T08:45:21Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,113 +339,63 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-07T22:45:22Z",
+   "lastUpdated": "2026-12-08T08:45:21Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
-  "nh-bank": {
-   "headline": "NH농협은행은 2027년 경영전략 비전을 '초지능·초금융·초격차'로 정하고(이투데이 11/29), 11월 30일 은행권 최초로 기업뱅킹에 생성형 AI 에이전트를 도입했습니다. 3분기 누적 순이익은 1조7523억원(10.9%↑)이며 연말 행장 인선이 진행 중입니다.",
-   "headnote": "생산적 금융 확대 속 건전성·내부통제를 지키면서 농업 환원과 AI 전환을 함께 해낼 인재인지가 핵심 화두입니다.",
+  "ibk": {
+   "headline": "IBK기업은행은 12월 7일 KDB생명 인수를 경쟁력 강화 방안 중 하나로 검토 중이나 확정된 사항은 없다고 공시했습니다(알파경제 12/7). 3분기 은행 별도 분기 최대 순이익(8011억원)에도 누적 연결 순이익은 2조2141억원으로 2% 줄어 비은행 포트폴리오 보강이 화두입니다.",
+   "headnote": "정책금융 공급 확대와 건전성·내부통제 강화를 함께 이뤄내는 방법이 지원자에게 던져진 핵심 화두입니다.",
    "keyNumbers": [
     {
-     "label": "농협은행 3분기 누적 당기순이익",
-     "source": "토요경제 10/28",
-     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
-     "value": "1조7523억원 (전년比 +10.9%)"
+     "label": "3분기 연결 순이익",
+     "source": "SBS Biz 10/26",
+     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
+     "value": "7712억원 (전년 동기 대비 +2.7%)"
     },
     {
-     "label": "농협금융지주 3분기 누적 순이익",
-     "source": "비즈워치 10/28",
-     "url": "https://news.bizwatch.co.kr/article/finance/2026/10/28/0037",
-     "value": "2조5278억원 (전년比 +11.9%)"
+     "label": "3분기 누적 연결 순이익",
+     "source": "SBS Biz 10/26",
+     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
+     "value": "2조2141억원 (전년 동기 대비 -2%)"
     },
     {
-     "label": "농업지원사업비(농협금융, 3분기 말)",
-     "source": "비즈워치 10/28",
-     "url": "https://news.bizwatch.co.kr/article/finance/2026/10/28/0037",
-     "value": "5198억원 (전년比 +6.6%)"
+     "label": "3분기 NIM",
+     "source": "SBS Biz 10/26",
+     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
+     "value": "1.61% (전 분기 대비 +0.02%p)"
     },
     {
-     "label": "농협은행 누적 NIM(카드 포함)",
-     "source": "토요경제 10/28",
-     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
-     "value": "1.71%"
+     "label": "3분기 말 총 연체율",
+     "source": "세계일보 10/27",
+     "url": "https://www.segye.com/newsView/20261027502622",
+     "value": "1.04% (2분기 말 0.94%)"
     },
     {
-     "label": "농협은행 연체율 / 고정이하여신비율(9월 말)",
-     "source": "토요경제 10/28",
-     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
-     "value": "0.54% / 0.53%"
+     "label": "중소기업대출 잔액·점유율",
+     "source": "SBS Biz 10/26",
+     "url": "https://biz.sbs.co.kr/amp/article/20000342179",
+     "value": "272조원 · 24.5%"
     },
     {
-     "label": "농협은행 보통주자본비율 / ROE",
-     "source": "토요경제 10/28",
-     "url": "https://sateconomy.co.kr/news/view/1065595075819815",
-     "value": "15.89% / 8.74%"
+     "label": "고정이하여신비율",
+     "source": "스마트투데이 10/26",
+     "url": "https://www.smarttoday.co.kr/ko-kr/articles/113139",
+     "value": "1.31%"
     },
     {
-     "label": "2026년 6급 신규직원 채용 인원",
-     "source": "스마트투데이 10/2",
-     "url": "https://www.smarttoday.co.kr/ko-kr/articles/112263",
-     "value": "380명"
+     "label": "대손비용률(누적)",
+     "source": "딜사이트 10/26",
+     "url": "https://dealsite.co.kr/articles/171362",
+     "value": "0.53% (전년 동기 대비 +0.09%p)"
+    },
+    {
+     "label": "연결 CET1비율",
+     "source": "블로터 10/26",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=676735",
+     "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-07T22:45:22Z",
-   "schedule": "매일 07:45·17:45 자동 수집"
-  },
-  "shinhan-bank": {
-   "headline": "김정남 차기 신한은행장 후보는 12월 4일 기업금융·비이자이익 확대와 정보보호 투자(내년 약 1150억원, 3년 3300억원)를 첫 메시지로 내놨습니다(파이낸셜뉴스 12/4). 신한은행 3분기 누적 순이익은 3조6837억원(전년 동기 대비 9.8% 증가)입니다.",
-   "headnote": "이자이익 기반 실적은 견조하지만 NIM 조정·가계대출 총량 관리 속에서 기업대출 중심의 '생산적 금융'과 AI·디지털자산 혁신, 그리고 정보보호·신뢰 회복이 동시에 과제인 시점이다.",
-   "keyNumbers": [
-    {
-     "label": "신한은행 2026년 3분기 순이익",
-     "source": "바이라인네트워크 10/27",
-     "url": "https://byline.network/2026/10/1027-6",
-     "value": "1조2252억원 (전분기 대비 5.9%↓)"
-    },
-    {
-     "label": "신한은행 3분기 누적 순이익",
-     "source": "바이라인네트워크 10/27",
-     "url": "https://byline.network/2026/10/1027-6",
-     "value": "3조6837억원 (전년 동기 대비 9.8%↑)"
-    },
-    {
-     "label": "신한금융 3분기 누적 순이익",
-     "source": "MTN 10/27",
-     "url": "https://news.mtn.co.kr/article/2026102714100040016",
-     "value": "5조274억원 (전년 동기 대비 12.7%↑)"
-    },
-    {
-     "label": "은행 NIM (3분기)",
-     "source": "MTN 10/27",
-     "url": "https://news.mtn.co.kr/article/2026102714100040016",
-     "value": "1.58% (전분기 대비 0.03%p↓)"
-    },
-    {
-     "label": "신한은행 연체율 / 고정이하여신비율",
-     "source": "바이라인네트워크 10/27",
-     "url": "https://byline.network/2026/10/1027-6",
-     "value": "0.29% / 0.29%"
-    },
-    {
-     "label": "그룹 CET1 비율 (9월 말)",
-     "source": "MTN 10/27",
-     "url": "https://news.mtn.co.kr/article/2026102714100040016",
-     "value": "13.62% (전분기 대비 0.12%p↑)"
-    },
-    {
-     "label": "그룹 ROE (3분기 누적 연환산)",
-     "source": "허프포스트코리아 10/27",
-     "url": "https://www.huffingtonpost.kr/article/261577",
-     "value": "11.9%"
-    },
-    {
-     "label": "그룹 대손비용률 (누적)",
-     "source": "허프포스트코리아 10/27",
-     "url": "https://www.huffingtonpost.kr/article/261577",
-     "value": "0.42%"
-    }
-   ],
-   "lastUpdated": "2026-12-07T22:45:22Z",
+   "lastUpdated": "2026-12-08T08:45:21Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,61 +451,158 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-07T22:45:22Z",
+   "lastUpdated": "2026-12-08T08:45:21Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
-  "woori-bank": {
-   "headline": "우리은행은 3분기 분기 기준 역대 최대인 1조276억원의 순이익을 내며 상반기 부진을 만회했고, 정진완 행장은 1년 연임이 결정됐습니다. 그룹 CET1 13.8%로 자본 여력이 커진 가운데 NIM 하락과 경쟁은행과의 이익 격차 축소가 남은 과제입니다.",
-   "headnote": "글로벌 부문 지원자에게는 인도네시아·캄보디아 법인 정상화와 싱가포르 지역본부·역외 원화거래 등 새 성장축을 함께 설명할 수 있는지가 핵심 화두입니다.",
+  "kb-bank": {
+   "headline": "KB금융 대추위가 11월 30일 서기원 경영기획그룹대표 부행장(1972년생)을 차기 국민은행장 후보로 추천했습니다(파이낸셜뉴스·이투데이 11/30). 이재근 회장 취임 후 첫 주요 계열사 CEO 인사로, 12월 행추위 심사와 주총을 거쳐 2027년 1월부터 2년 임기가 확정됩니다.",
+   "headnote": "기업대출 중심 성장(생산적 금융)과 AI 전환을 추진하면서 ELS 제재 마무리 이후 소비자 신뢰·정보보호 강화가 핵심 과제로 부각된 시점입니다.",
    "keyNumbers": [
     {
-     "label": "우리금융 3분기 당기순이익",
-     "source": "바이라인네트워크 10/25",
-     "url": "https://byline.network/2026/10/1023-14/",
-     "value": "1조492억원 (두 분기 연속 1조원)"
+     "label": "KB금융 2026년 3분기 누적 순이익",
+     "source": "SBS Biz 10/29",
+     "url": "https://biz.sbs.co.kr/amp/article/20000343022",
+     "value": "5조7,921억원 (전년 대비 +13.1%, 역대 최대)"
     },
     {
-     "label": "우리은행 3분기 순이익 / 누적",
-     "source": "바이라인네트워크 10/25",
-     "url": "https://byline.network/2026/10/1023-14/",
-     "value": "1조276억원 / 2조4006억원"
+     "label": "KB금융 2026년 3분기 순이익",
+     "source": "SBS Biz 10/29",
+     "url": "https://biz.sbs.co.kr/amp/article/20000343022",
+     "value": "1조9,075억원 (전년 대비 +13.1%, 전분기 대비 -4.3%)"
     },
     {
-     "label": "그룹 CET1비율(3분기 말, 잠정)",
-     "source": "딜사이트 10/23",
-     "url": "https://dealsite.co.kr/articles/171273",
-     "value": "13.8% (실질 13.95%)"
+     "label": "국민은행 3분기 누적 순이익 (잠정, 정정 전)",
+     "source": "시대 10/29",
+     "url": "https://www.sidae.com/article/2026102913400047529",
+     "value": "3조5,763억원 (전년 대비 +6.3%)"
     },
     {
-     "label": "우리은행 3분기 NIM",
-     "source": "한국금융신문 10/26",
-     "url": "https://www.fntimes.com/html/view.php?ud=2026102322031740271b5a221379_18",
-     "value": "1.43% (전분기比 약 7bp↓)"
+     "label": "국민은행 3분기 순이익 (잠정, 정정 전)",
+     "source": "시대 10/29",
+     "url": "https://www.sidae.com/article/2026102913400047529",
+     "value": "1조3,509억원 (전분기 대비 +20.1%)"
     },
     {
-     "label": "우리은행 대기업여신(9월 말)",
-     "source": "한국금융신문 10/26",
-     "url": "https://www.fntimes.com/html/view.php?ud=2026102322031740271b5a221379_18",
-     "value": "63조7336억원 (19.4%↑)"
+     "label": "국민은행 3분기 누적 순이익 (ELS 환입 반영 정정 공시 후)",
+     "source": "MTN 11/11",
+     "url": "https://news.mtn.co.kr/article/2026111118004298643",
+     "value": "3조7,484억원"
     },
     {
-     "label": "우리은행 연체율(3분기 말)",
-     "source": "허프포스트코리아 11/2",
-     "url": "https://www.huffingtonpost.kr/article/261729",
-     "value": "0.46% (전분기比 0.03%p↑)"
+     "label": "국민은행 NIM (3분기)",
+     "source": "바이라인네트워크 10/29",
+     "url": "https://byline.network/2026/10/1029-3/",
+     "value": "1.72% (전분기 대비 -0.02%p)"
     },
     {
-     "label": "미래동반성장프로젝트 1년 공급액",
-     "source": "경북매일 10/21",
-     "url": "https://kbmaeil.com/article/20261021500431",
-     "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
+     "label": "KB금융 CET1 비율 (9월 말)",
+     "source": "바이라인네트워크 10/29",
+     "url": "https://byline.network/2026/10/1029-3/",
+     "value": "13.80% (BIS비율 16.02%)"
+    },
+    {
+     "label": "국민은행 중소기업 연체율 (9월 말)",
+     "source": "토요경제 11/3",
+     "url": "https://sateconomy.co.kr/news/view/1065587185387715",
+     "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-07T22:45:22Z",
+   "lastUpdated": "2026-12-08T08:45:21Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "woori-bank",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "글로벌이코노믹",
+   "summary": "우리은행은 12월 1일 서울신라호텔에서 우수고객 대상 'TWO CHAIRS 2027 Investment Insight' 세미나를 열어 2027년 금융시장·부동산 전망을 공유했습니다. 그룹의 은행·증권·보험 역량을 결합해 자산관리 수요에 대응하겠다고 밝혔습니다.",
+   "title": "우리은행, VIP 고객 대상 '2027 투자 인사이트' 우리W세미나 개최",
+   "type": "news",
+   "url": "https://www.g-enews.com/article/Economy/2026/12/202612081353276177cd0bfacc1c_1",
+   "_id": "n-20261208-woori-wm-seminar"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "전사",
+   "source": "비즈니스포스트",
+   "summary": "신한은행 부행장 12명 중 9명의 임기가 올해 말 끝나며, 강대오·이봉재 부행장은 2027년부터 신한펀드파트너스·신한저축은행 사장으로 옮깁니다. 김정남 내정자는 고객 신뢰 회복과 글로벌·WM·기업금융 경쟁력 강화를 강조했고, 인사 발표는 12월 말로 예상됩니다.",
+   "title": "신한은행 부행장 12명 중 9명 연말 임기만료…김정남號 첫 인사 주목",
+   "type": "news",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453982",
+   "_id": "n-20261208-sh-vp-9-expire"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "posco-intl",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "식량·팜",
+   "source": "이투데이",
+   "summary": "유안타증권은 2027년 인니팜 매출 1조3358억원(+34.2%), 영업이익 2609억원(+16.1%)을 전망했습니다. 정제법인 PT.ARC 평균 가동률 82.5%로 약 280억원 증익, 인니팜은 연결 영업이익의 약 16%·연간 증익분의 약 23%를 차지할 것으로 봤습니다(전망). 투자의견 매수, 목표주가 11만2000원 유지.",
+   "title": "유안타證 \"포스코인터 내년 인니팜 영업익 2609억…전사 증익 23% 기여\" 전망",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2657959",
+   "_id": "n-20261208-pi-yuanta-palm"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "posco-intl",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "철강",
+   "source": "머니투데이",
+   "summary": "올해 1~10월 미국 철강 수입에서 한국산이 18.7%(349만t)로 브라질(13.2%)·캐나다(12.8%)를 제치고 1위였으며, 지난해 연간(241만t)보다 약 44% 많습니다. 현재 50% 관세가 적용되며 증가분은 주로 철근입니다. 11월 철강제품 수출은 전년 동월 대비 23.9% 늘었고, 8일 POSCO홀딩스 주가는 장중 약 8.8% 올랐습니다.",
+   "title": "韓, 1~10월 美 철강 수입 점유율 18.7%로 1위…철강주 강세",
+   "type": "news",
+   "url": "https://www.mt.co.kr/stock/2026/12/08/2026120811143633872",
+   "_id": "n-20261208-pi-us-steel-import-top"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "nh-bank",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "뉴스클레임",
+   "summary": "NH농협은행은 12월 31일까지 NH올원뱅크 고객을 대상으로 경품 응모·격려 댓글 이벤트를 진행해 총 2026명에게 골드바 3돈, 닌텐도 스위치2, 모바일 상품권 등을 제공합니다.",
+   "title": "NH농협은행, 올원뱅크 연말 감사제…2026명 추첨 경품",
+   "type": "news",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086038",
+   "_id": "n-20261208-nh-allone-yearend"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "knia",
+   "date": "2026-12-08",
+   "important": true,
+   "segment": "제도·감독",
+   "source": "파이낸셜뉴스",
+   "summary": "금감원은 2026년 결산 공시부터 금리 1%p 변동 시 자산·부채·순자산 가치와 듀레이션갭, 주가 20% 변동 시 지급여력비율 변화를 공시하도록 했습니다. 후순위채·신종자본증권 발행 내역을 별도 공개하고, 퇴직연금 유동성 비율·GA 운영위험액(내년 상반기)·사업비 예실차도 추가됩니다. DB손보·한화손보 등 6개사가 참여한 TF를 거쳐 마련됐습니다.",
+   "title": "금감원, 2026년 결산부터 보험사 위험관리 공시 강화",
+   "type": "news",
+   "url": "https://www.fnnews.com/news/202612081534083098",
+   "_id": "n-20261208-knia-risk-disclosure"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "ibk",
+   "date": "2026-12-08",
+   "important": true,
+   "segment": "전사",
+   "source": "비즈니스워치",
+   "summary": "3분기 누적 기업은행 연결 순이익 중 은행 별도 비중은 90.7%(2조89억원)입니다. KDB생명은 9월 말 자본총계 2985억원(연초 대비 27%↓), 경과조치 미적용 K-ICS 71.82%, 기본자본비율 경과조치 후 33%로 내년 규제 기준 50%에 못 미칩니다. 보험 자회사 출자금에는 250% 위험가중치가 적용되며, 정상화에 최소 1~2조원이 필요하다는 분석(iM증권)이 나왔습니다.",
+   "title": "기업은행 KDB생명 인수 검토…관건은 '자본부담' 완화",
+   "type": "news",
+   "url": "https://news.bizwatch.co.kr/article/finance/2026/12/08/0022",
+   "_id": "n-20261208-ibk-kdb-capital-burden"
+  },
   {
    "addedAt": "2026-12-07T22:45:22Z",
    "company": "woori-bank",
@@ -537,6 +628,19 @@
    "type": "news",
    "url": "https://www.g-enews.com/article/Economy/2026/12/202612071016472099bb91c46fcd_1",
    "_id": "n-20261207-woori-won-cert-10m"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "woori-bank",
+   "date": "2026-12-07",
+   "important": false,
+   "segment": "기업금융",
+   "source": "데일리한국",
+   "summary": "1년 연임이 결정된 정진완 행장은 경영 연속성 속에 수익성 제고, 확보한 자본여력의 영업력 전환, 우량 기업고객 확보, 증권·보험 등 비은행 계열사와의 공동 영업을 과제로 삼을 것으로 보도됐습니다.",
+   "title": "4대 은행장 인선 마무리…우리은행은 자본여력의 영업력 전환",
+   "type": "news",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432937",
+   "_id": "n-20261207-woori-2027-keywords"
   },
   {
    "addedAt": "2026-12-07T08:45:36Z",
@@ -695,6 +799,19 @@
    "_id": "n-20261207-kb-golden-days-concert"
   },
   {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "kb-bank",
+   "date": "2026-12-07",
+   "important": false,
+   "segment": "디지털·AI",
+   "source": "데일리한국",
+   "summary": "서기원 차기 국민은행장 후보(1972년생)는 AI·디지털 혁신, KB스타뱅킹 중심 플랫폼 전략, 그룹 계열사 상품 연계를 키워드로 제시한 것으로 보도됐습니다. 은행권 공통 과제로 가계대출 중심 성장의 한계, 생산적 금융 확대, 위험가중자산 증가에 따른 자본비율 부담이 꼽혔습니다.",
+   "title": "4대 은행장 인선 마무리…KB는 AI·KB스타뱅킹 플랫폼 전략",
+   "type": "news",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432937",
+   "_id": "n-20261207-kb-2027-keywords"
+  },
+  {
    "addedAt": "2026-12-07T22:45:22Z",
    "company": "ibk",
    "date": "2026-12-07",
@@ -732,6 +849,19 @@
    "type": "news",
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002204",
    "_id": "n-20261206-nh-smallbiz-guarantee-24tn"
+  },
+  {
+   "addedAt": "2026-12-08T08:45:21Z",
+   "company": "nh-bank",
+   "date": "2026-12-06",
+   "important": false,
+   "segment": "전사",
+   "source": "비즈니스포스트",
+   "summary": "강태영 행장 임기는 12월 31일까지이며 농협금융 임추위는 20일께 열릴 것으로 전망됩니다. 하마평에 황종연 농협금융 부사장, 조청래 농협중앙회 기획조정본부장이 오릅니다. 농협은행은 7월 AI 전문기업 애자일소다를 자회사로 편입해 넉 달 만에 AI 에이전트 시제품 10종을 선보였습니다.",
+   "title": "농협은행장 인선만 남아…강태영 연임 갈림길, 임추위 20일께 전망",
+   "type": "news",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453743",
+   "_id": "n-20261206-nh-ceo-race-bp"
   },
   {
    "addedAt": "2026-12-06T08:45:23Z",
@@ -6040,7 +6170,7 @@
   {
    "angle": "본업 경쟁력(중기금융)을 바탕으로 비이자·그룹 시너지를 키우는 방향을 언급할 수 있습니다.",
    "company": "ibk",
-   "detail": "3분기 은행 별도 순이익은 8011억원으로 분기 기준 최대를 기록했고 NIM은 1.61%로 개선됐습니다. 그러나 자회사 누적 순이익이 26.6% 줄고 충당금이 늘면서 누적 연결 순이익은 2조2141억원으로 2% 감소했습니다. 3분기 말 연결 CET1비율은 11.48%입니다. 2025년 연결 순이익 중 은행 별도 비중이 약 88%인 가운데, 12월 7일 KDB생명 인수를 '경쟁력 강화 방안 중 하나로 검토 중이며 확정된 사항은 없다'고 공시했습니다(재공시 2027년 1월 6일).",
+   "detail": "3분기 은행 별도 순이익은 8011억원으로 분기 기준 최대를 기록했고 NIM은 1.61%로 개선됐습니다. 그러나 자회사 누적 순이익이 26.6% 줄고 충당금이 늘면서 누적 연결 순이익은 2조2141억원으로 2% 감소했습니다. 3분기 말 연결 CET1비율은 11.48%입니다. 3분기 누적 연결 순이익 중 은행 별도 비중이 90.7%인 가운데, 12월 7일 KDB생명 인수를 '경쟁력 강화 방안 중 하나로 검토 중이며 확정된 사항은 없다'고 공시했습니다(재공시 2027년 1월 6일). KDB생명은 경과조치 미적용 K-ICS 71.82%, 기본자본비율 33%(경과조치 후)로 내년 기준 50%에 못 미치며, 보험 자회사 출자금에는 250% 위험가중치가 적용돼 자본부담 완화가 관건으로 꼽힙니다.",
    "impact": "자회사·해외 수익성 회복과 자본비율 관리가 주주환원 여력에 영향을 줄 수 있습니다.",
    "order": 7,
    "segment": "전사",
@@ -6064,6 +6194,11 @@
      "date": "2026-12-07",
      "name": "알파경제",
      "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=202154"
+    },
+    {
+     "date": "2026-12-08",
+     "name": "비즈니스워치",
+     "url": "https://news.bizwatch.co.kr/article/finance/2026/12/08/0022"
     }
    ],
    "status": "본체 견조",
