@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T23:37:41Z",
+ "generatedAt": "2026-12-09T09:37:44Z",
  "companies": [
   {
    "id": "ibk",
@@ -183,7 +183,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-08T22:45:21Z",
+   "lastUpdated": "2026-12-09T08:45:34Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -239,7 +239,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-08T22:45:21Z",
+   "lastUpdated": "2026-12-09T08:45:34Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,7 +295,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-08T22:45:21Z",
+   "lastUpdated": "2026-12-09T08:45:34Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -345,7 +345,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-08T22:45:21Z",
+   "lastUpdated": "2026-12-09T08:45:34Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -401,7 +401,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-08T22:45:21Z",
+   "lastUpdated": "2026-12-09T08:45:34Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,7 +457,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-08T22:45:21Z",
+   "lastUpdated": "2026-12-09T08:45:34Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -507,11 +507,76 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-08T22:45:21Z",
+   "lastUpdated": "2026-12-09T08:45:34Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-09T08:45:34Z",
+   "company": "ibk",
+   "date": "2026-12-09",
+   "important": true,
+   "segment": "전사",
+   "source": "데일리안",
+   "summary": "일곱 차례 매각이 무산된 KDB생명 인수를 기업은행이 검토 중이며, 한 달 안에 재공시할 예정입니다. 3분기 누적 은행 별도 순이익(2조89억원)은 연결 순이익의 90.7%이고, 경과조치 없이 KDB생명 K-ICS를 130%로 올리려면 가용자본 약 8750억원이 더 필요하다는 단순 계산이 제시됐습니다. 직전 한국투자금융지주와의 협상은 자본확충 규모 이견으로 11월 18일 종료됐습니다.",
+   "title": "KDB생명 인수 검토…기업은행, 사업 확장과 증자 부담 '저울질'",
+   "type": "news",
+   "url": "https://www.dailian.co.kr/news/view/1725175/7%EC%A0%848%EA%B8%B0-KDB%EC%83%9D%EB%AA%85-%EC%9D%B8%EC%88%98%EC%A0%84%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89-%EC%82%AC-2026",
+   "_id": "n-20261209-ibk-kdb-weigh"
+  },
+  {
+   "addedAt": "2026-12-09T08:45:34Z",
+   "company": "nh-bank",
+   "date": "2026-12-09",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "글로벌경제신문",
+   "summary": "NH농협은행이 'NH올원e예금' 금리를 연 3.65%에서 3.75%로 0.10%p 올려 5대 은행 대표 정기예금 중 가장 높습니다. 하나은행은 3.70%로 올렸고, KB국민·우리·신한 대표 정기예금 최고 금리는 모두 연 3.60%입니다.",
+   "title": "NH농협은행 'NH올원e예금' 연 3.75%로 인상…5대 은행 대표 예금 중 최고",
+   "type": "news",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890156",
+   "_id": "n-20261209-nh-deposit-375"
+  },
+  {
+   "addedAt": "2026-12-09T08:45:34Z",
+   "company": "posco-intl",
+   "date": "2026-12-09",
+   "important": false,
+   "segment": "전사",
+   "source": "디지털데일리",
+   "summary": "포스코그룹이 포스코인터내셔널 등 9개 그룹사와 함께 연말 이웃사랑 성금 100억원을 기탁해 1999년 이후 누적 2,220억원이 됐습니다. 포스코인터내셔널은 복지시설 태양광 설비 지원 '에너지드림' 사업을 진행하는 것으로 소개됐습니다(개별 분담액 미공개).",
+   "title": "포스코그룹, 연말 이웃사랑 성금 100억원 기탁…누적 2220억원",
+   "type": "news",
+   "url": "https://www.ddaily.co.kr/page/view/2026120914024684944",
+   "_id": "n-20261209-pi-group-donation"
+  },
+  {
+   "addedAt": "2026-12-09T08:45:34Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-09",
+   "important": true,
+   "segment": "기업금융",
+   "source": "파이낸셜뉴스",
+   "summary": "신한은행의 1~9월 생산적금융 공급액은 16조2191억원으로 전년 동기 대비 43.0% 늘어 기업여신 증가율(8.7%)을 웃돌았고, 기업여신 중 비중은 40.0%입니다. 9월 말 포용금융 공급액은 5조9147억원(연간 목표 3조원)이며, 2030년까지 생산적금융 95조원·포용금융 15조원을 공급할 계획입니다. 2027년 5월부터 연차보고서를 냅니다.",
+   "title": "신한금융 '생산적금융 임팩트북' 발간…은행 생산적금융 16조 공급(+43%)",
+   "type": "news",
+   "url": "https://www.fnnews.com/news/202612090927033381",
+   "_id": "n-20261209-sh-impact-book"
+  },
+  {
+   "addedAt": "2026-12-09T08:45:34Z",
+   "company": "woori-bank",
+   "date": "2026-12-09",
+   "important": false,
+   "segment": "글로벌",
+   "source": "폴리뉴스",
+   "summary": "12월 7일 기준 5대 은행(KB국민·신한·하나·우리·NH농협) 기업 달러예금은 700억6500만달러로 처음 700억달러를 넘었고, 기업 엔화예금은 1조407억엔으로 합산 약 100조6000억원입니다. 반도체 수출 호조가 배경으로 꼽혔으며, 은행별 수치는 공개되지 않았습니다.",
+   "title": "5대 은행 기업 달러·엔화예금 100조원 돌파…역대 최대",
+   "type": "news",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750327",
+   "_id": "n-20261209-woori-fx-deposit-100tn"
+  },
   {
    "addedAt": "2026-12-08T22:45:21Z",
    "company": "ibk",
@@ -604,6 +669,19 @@
    "_id": "n-20261208-nh-ceo-candidates-sentv"
   },
   {
+   "addedAt": "2026-12-09T08:45:34Z",
+   "company": "nh-bank",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "전사",
+   "source": "디지털포스트",
+   "summary": "농협금융 임추위가 이달 중 차기 농협은행장 최종 후보군을 확정할 예정입니다. 임추위원 6명 중 독립이사는 4명이며, 당국의 '전원 독립이사' 지배구조 개선안은 법 개정 전이라 이번 인사에 의무 적용되지 않습니다. 금감원은 자회사 CEO 선임 후 절차를 점검할 계획입니다.",
+   "title": "농협금융 임추위, 이달 행장 숏리스트 확정 예정…위원 구성 독립성 과제",
+   "type": "news",
+   "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61615",
+   "_id": "n-20261208-nh-committee-governance"
+  },
+  {
    "addedAt": "2026-12-08T22:45:21Z",
    "company": "posco-intl",
    "date": "2026-12-08",
@@ -667,6 +745,19 @@
    "type": "news",
    "url": "http://www.press9.kr/news/articleView.html?idxno=87930",
    "_id": "n-20261208-woori-branch-merge-19"
+  },
+  {
+   "addedAt": "2026-12-09T08:45:34Z",
+   "company": "woori-bank",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "기업금융",
+   "source": "한국정경신문",
+   "summary": "우리은행은 11월 25일 경기도개인(개별)화물자동차운송사업협회와 2029년 11월까지 업무협약을 맺었습니다. 은행은 상용차 구매 대출, 우리카드는 주유카드 할인, 우리금융캐피탈은 상용차 할부 금융을 맡아 고정비 부담 완화를 지원합니다.",
+   "title": "우리은행, 개별화물협회와 협약…차량 구매부터 주유까지 그룹 연계 지원",
+   "type": "news",
+   "url": "https://kpenews.com/View.aspx?No=4348024",
+   "_id": "n-20261208-woori-truck-finance"
   },
   {
    "addedAt": "2026-12-08T08:45:21Z",
