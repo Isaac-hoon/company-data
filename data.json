@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:37:26Z",
+ "generatedAt": "2026-12-11T23:37:49Z",
  "companies": [
   {
    "id": "ibk",
@@ -183,7 +183,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-11T08:46:40Z",
+   "lastUpdated": "2026-12-11T22:46:32Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -239,7 +239,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-11T08:46:40Z",
+   "lastUpdated": "2026-12-11T22:46:32Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,7 +295,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-11T08:46:40Z",
+   "lastUpdated": "2026-12-11T22:46:32Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -345,7 +345,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-11T08:46:40Z",
+   "lastUpdated": "2026-12-11T22:46:32Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -401,7 +401,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-11T08:46:40Z",
+   "lastUpdated": "2026-12-11T22:46:32Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,7 +457,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-11T08:46:40Z",
+   "lastUpdated": "2026-12-11T22:46:32Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -507,7 +507,7 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-11T08:46:40Z",
+   "lastUpdated": "2026-12-11T22:46:32Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
@@ -537,6 +537,19 @@
    "type": "news",
    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454242",
    "_id": "n-20261211-ibk-im-kdb-dividend"
+  },
+  {
+   "addedAt": "2026-12-11T22:46:32Z",
+   "company": "ibk",
+   "date": "2026-12-11",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "로이슈",
+   "summary": "기업은행은 12월 12일 서울 송파구 키자니아의 성인 대상 행사 '키즈아니야'에서 현역병·전역자 대상 IBK나라사랑카드 현장 발급을 지원합니다. 31일까지 스마일페이에 카드를 등록하고 G마켓 게이밍 PC 기획전에서 3만원 이상 결제하면 8%(최대 30만원) 즉시 할인됩니다.",
+   "title": "IBK기업은행, 키자니아 성인 행사서 나라사랑카드 현장 발급",
+   "type": "news",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202612111620086496204ead0791_12",
+   "_id": "n-20261211-ibk-narasarang-kidzania"
   },
   {
    "addedAt": "2026-12-11T08:46:40Z",
@@ -680,6 +693,19 @@
    "type": "news",
    "url": "https://newspim.com/news/view/20261210000669",
    "_id": "n-20261210-ibk-kdb-merger-capital"
+  },
+  {
+   "addedAt": "2026-12-11T22:46:32Z",
+   "company": "kb-bank",
+   "date": "2026-12-10",
+   "important": false,
+   "segment": "전사",
+   "source": "쿠키뉴스",
+   "summary": "KB금융이 KB손해보험 대표 후보로 오병주 부사장(1973년생)을 추천하고, 국민카드·라이프생명·캐피탈·인베스트먼트 4곳 대표는 재추천했습니다. KB증권은 강진두 단독대표 체제로 바뀌며, 앞서 국민은행장 후보로 서기원 부행장(1972년생)이 추천됐습니다. 이달 중 주주총회에서 확정되며 신임 임기 2년, 연임 1년입니다.",
+   "title": "KB금융 계열사 CEO 인사…KB손보 73년생 오병주 발탁, KB증권 단독대표",
+   "type": "news",
+   "url": "https://kukinews.com/article/view/kuk202612100135",
+   "_id": "n-20261210-kb-group-ceo-reshuffle"
   },
   {
    "addedAt": "2026-12-10T22:45:24Z",
