@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:37:43Z",
+ "generatedAt": "2026-12-13T23:37:32Z",
  "companies": [
   {
    "id": "ibk",
@@ -183,7 +183,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-13T08:46:37Z",
+   "lastUpdated": "2026-12-13T22:46:39Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -239,7 +239,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-13T08:46:37Z",
+   "lastUpdated": "2026-12-13T22:46:39Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,7 +295,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-13T08:46:37Z",
+   "lastUpdated": "2026-12-13T22:46:39Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -345,7 +345,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-13T08:46:37Z",
+   "lastUpdated": "2026-12-13T22:46:39Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -401,7 +401,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-13T08:46:37Z",
+   "lastUpdated": "2026-12-13T22:46:39Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,7 +457,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-13T08:46:37Z",
+   "lastUpdated": "2026-12-13T22:46:39Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -507,7 +507,7 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-13T08:46:37Z",
+   "lastUpdated": "2026-12-13T22:46:39Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
@@ -524,6 +524,19 @@
    "type": "news",
    "url": "https://www.hankooki.com/news/articleView.html?idxno=350705",
    "_id": "n-20261213-kb-leading-bank-race"
+  },
+  {
+   "addedAt": "2026-12-13T22:46:39Z",
+   "company": "kb-bank",
+   "date": "2026-12-13",
+   "important": false,
+   "segment": "전사",
+   "source": "아시아투데이",
+   "summary": "KB금융그룹이 12월 14일부터 2027년 2월 26일까지 여의도 KB국민은행 신관 KB아트갤러리에서 그룹 캐릭터 '스타프렌즈'로 역사 속 혁신의 순간을 재해석한 일러스트 특별전을 엽니다.",
+   "title": "KB금융, 스타프렌즈 미술 특별전 '세상을 바꾼 순간들' 14일 개막",
+   "type": "news",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005056",
+   "_id": "n-20261213-kb-starfriends-exhibit"
   },
   {
    "addedAt": "2026-12-12T22:46:38Z",
@@ -563,6 +576,19 @@
    "type": "news",
    "url": "https://www.g-enews.com/article/World/2026/12/202612130447281948c1ed9d56c_1",
    "_id": "n-20261213-pi-south-andaman"
+  },
+  {
+   "addedAt": "2026-12-13T22:46:39Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-13",
+   "important": false,
+   "segment": "기업금융",
+   "source": "머니투데이(서플 재인용)",
+   "summary": "김정남 내정자는 2020~2021년 기업고객부장으로 중소·중견기업 금융지원을 맡았고, 2022년 기업고객부·SOHO고객부 통합 후 소상공인 지원까지 관할했습니다. 2020년 2월 7일~12월 31일 신한은행 코로나 금융지원은 27만2223건·35조2572억원(신규 12조8305억원, 만기연장·상환유예 22조4201억원)으로 5대 은행 중 건수·금액 1위였습니다.",
+   "title": "김정남 차기 신한은행장, 코로나 시기 기업고객부장으로 기업금융 지원 총괄",
+   "type": "news",
+   "url": "https://supple.kr/news/cmxl24vulovomvrxh6wf3hlg8",
+   "_id": "n-20261213-sh-kim-corp-finance"
   },
   {
    "addedAt": "2026-12-13T08:46:37Z",
@@ -1382,6 +1408,19 @@
    "type": "news",
    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453982",
    "_id": "n-20261208-sh-vp-9-expire"
+  },
+  {
+   "addedAt": "2026-12-13T22:46:39Z",
+   "company": "woori-bank",
+   "date": "2026-12-08",
+   "important": false,
+   "segment": "디지털·AI",
+   "source": "스마트투데이",
+   "summary": "우리은행이 AI 기본법과 금융당국 가이드라인을 반영해 위험평가·등급 분류·검증·승인·운영 중 점검을 하나로 묶은 '통합 AI 거버넌스 시스템'을 구축했습니다. 이달 출시 예정인 AI 에이전트 과제는 당초 97개에서 127개로 늘었고, 10월에는 관련 내부 규정과 업무 절차를 먼저 개편했습니다.",
+   "title": "우리은행, 통합 AI 거버넌스 시스템 구축…AI 에이전트 과제 97→127개",
+   "type": "news",
+   "url": "https://www.smarttoday.co.kr/ko-kr/articles/114410",
+   "_id": "n-20261208-woori-ai-governance"
   },
   {
    "addedAt": "2026-12-08T22:45:21Z",
