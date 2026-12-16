@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:37:35Z",
+ "generatedAt": "2026-12-16T09:37:33Z",
  "companies": [
   {
    "id": "ibk",
@@ -183,7 +183,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-15T22:46:39Z",
+   "lastUpdated": "2026-12-16T08:46:30Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -239,7 +239,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-15T22:46:39Z",
+   "lastUpdated": "2026-12-16T08:46:30Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,7 +295,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-15T22:46:39Z",
+   "lastUpdated": "2026-12-16T08:46:30Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -345,7 +345,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-15T22:46:39Z",
+   "lastUpdated": "2026-12-16T08:46:30Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -401,7 +401,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-15T22:46:39Z",
+   "lastUpdated": "2026-12-16T08:46:30Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,7 +457,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-15T22:46:39Z",
+   "lastUpdated": "2026-12-16T08:46:30Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -507,11 +507,63 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-15T22:46:39Z",
+   "lastUpdated": "2026-12-16T08:46:30Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "kb-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "M이코노미뉴스",
+   "summary": "16일 오전 9시 25분 기준 KB금융은 2.69% 내린 13만400원에 거래됐고, 주요 금융지주는 전날에도 6~7%대 하락했습니다. 한화투자증권은 신용위험 상승 국면을 배경으로 꼽으면서도 국내 은행은 비용을 선제 반영해 이익 변동성이 낮아 어닝 쇼크 가능성은 작다고 전망했습니다.",
+   "title": "고금리 장기화·신용위험 우려에 금융주 이틀째 약세…KB금융 -2.69%",
+   "type": "news",
+   "url": "https://www.m-economynews.com/news/article.html?no=74472",
+   "_id": "n-20261216-kb-bankstocks-credit"
+  },
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "knia",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "손해보험 산업",
+   "source": "보험저널",
+   "summary": "16일 증시에서 보험주가 일제히 반등해 현대해상이 5.46% 올랐고 DB손해보험(15만7,500원)과 한화손해보험(6,530원)은 나란히 3.82% 상승했습니다. 상장 법인보험대리점(GA) 2종목은 4% 안팎 하락해 대조를 보였습니다.",
+   "title": "16일 손보·생보주 일제히 반등…현대해상 5.46%↑, DB손보·한화손보 3.82%↑",
+   "type": "news",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34508",
+   "_id": "n-20261216-knia-ins-stocks-rebound"
+  },
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "nh-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "전사",
+   "source": "핀포인트뉴스",
+   "summary": "2027년 1월 3일까지 전국 17개 지역에서 126명을 선발해 3~10월 금융교육·농촌봉사·홍보 활동을 맡깁니다. 우수 활동자는 은행장 표창 수여일로부터 5년 이내 농협은행 채용 시 서류전형 1회 면제 혜택을 받으며, 14기는 금융교육 1,979회를 수행했습니다.",
+   "title": "NH농협은행, 대학생봉사단 N돌핀 15기 126명 모집…우수자 채용 서류 면제",
+   "type": "news",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514825",
+   "_id": "n-20261216-nh-ndolphin-15"
+  },
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "posco-intl",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "전사",
+   "source": "잡포스트",
+   "summary": "16일 오후 1시 54분 기준 포스코인터내셔널 주가는 전일 대비 5,050원(9.47%) 내린 4만8,250원(장중 고가 5만2,800원). 같은 날 코스피는 미국 추가 긴축 우려와 AI 투자 불확실성으로 장 초반 2%대 하락했습니다(헤럴드경제).",
+   "title": "포스코인터 주가 장중 9%대 조정…증시 전반 약세 속 4만8250원",
+   "type": "news",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245644",
+   "_id": "n-20261216-pi-stock-adjust"
+  },
   {
    "addedAt": "2026-12-15T22:46:39Z",
    "company": "posco-intl",
@@ -537,6 +589,58 @@
    "type": "news",
    "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/16/20261216032001",
    "_id": "n-20261216-posco-chairsearch"
+  },
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "M이코노미뉴스",
+   "summary": "16일 오전 9시 25분 기준 신한지주 -3.00%, KB금융 -2.69%, 하나금융 -3.13%로 금융주가 이틀째 하락했습니다(전날 주요 금융지주 6~7%대 하락). 한화투자증권은 '신용위험이 상승하는 국면'이라고 진단하면서도 대형 은행주 하락 폭은 과도하며 어닝 쇼크 가능성은 작다고 전망했습니다.",
+   "title": "고금리 장기화·신용위험 우려에 금융주 이틀째 약세…신한지주 -3.00%",
+   "type": "news",
+   "url": "https://www.m-economynews.com/news/article.html?no=74472",
+   "_id": "n-20261216-sh-bankstocks-credit"
+  },
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "전사",
+   "source": "아주경제",
+   "summary": "근속 15년 이상 직원 중 1979년생 이전 출생자(RS직군은 1987년생 이전)가 대상이며, 출생연도에 따라 월 기본급 3~31개월분의 특별퇴직금을 지급합니다. 퇴직일은 2027년 1월 4일이며, 은행은 인력 운용 효율화로 신규 채용 여력을 확보할 방침이라고 밝혔습니다.",
+   "title": "신한은행, 21일까지 연말 희망퇴직 접수…RS직군은 1987년생까지",
+   "type": "news",
+   "url": "https://www.ajunews.com/view/20261216170314118",
+   "_id": "n-20261216-sh-early-retire"
+  },
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "뉴데일리",
+   "summary": "KMAC 주관 '2026 고객이 가장 추천하는 기업(KNPS)' 은행부문 13년 연속 1위. 올해 KS-SQI·KSQI·KCSI·NCSI 등 5대 고객만족도 평가를 석권해 금융권 최초 10년 연속 5관왕을 달성했으며, 고객자문단·CPO 판매 점검·AI 에이전트 기반 보이스피싱 모니터링 등이 평가받았습니다.",
+   "title": "신한은행, KNPS 은행부문 13년 연속 1위…고객만족도 10년 연속 5관왕",
+   "type": "news",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650187.html",
+   "_id": "n-20261216-sh-knps-13yr"
+  },
+  {
+   "addedAt": "2026-12-16T08:46:30Z",
+   "company": "woori-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "전사",
+   "source": "이투데이",
+   "summary": "우리은행이 15일 대한민국역사박물관과 '근현대 금융사 가치 확산 및 연구 활성화' 협약을 맺었습니다. 대한천일은행 창립청원서와 송도사개치부법 회계장부 등 국가지정기록물 사료 75점을 전시·교육에 활용하고 어린이 금융 체험 공간 조성, 공동 연구도 추진합니다.",
+   "title": "우리은행, 대한민국역사박물관과 협약…대한천일은행 사료 75점 활용",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2661683",
+   "_id": "n-20261216-woori-history-museum"
   },
   {
    "addedAt": "2026-12-15T22:46:39Z",
