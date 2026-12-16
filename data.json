@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:37:33Z",
+ "generatedAt": "2026-12-16T23:37:29Z",
  "companies": [
   {
    "id": "ibk",
@@ -183,7 +183,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-16T08:46:30Z",
+   "lastUpdated": "2026-12-16T22:46:41Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -239,7 +239,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-16T08:46:30Z",
+   "lastUpdated": "2026-12-16T22:46:41Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -295,7 +295,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-16T08:46:30Z",
+   "lastUpdated": "2026-12-16T22:46:41Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -345,7 +345,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-16T08:46:30Z",
+   "lastUpdated": "2026-12-16T22:46:41Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -401,7 +401,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-16T08:46:30Z",
+   "lastUpdated": "2026-12-16T22:46:41Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -457,7 +457,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-16T08:46:30Z",
+   "lastUpdated": "2026-12-16T22:46:41Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -507,11 +507,63 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-16T08:46:30Z",
+   "lastUpdated": "2026-12-16T22:46:41Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "kb-bank",
+   "date": "2026-12-17",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울신문",
+   "summary": "KB국민·신한·우리은행의 금통장 계좌 수는 2026년 1월 말 34만1160개에서 12월 14일 35만3652개로 3.7% 늘었습니다. 국내 금값이 고점 대비 40% 넘게 떨어진 가운데 분할 매수 문의가 많았고, 골드바 판매액은 전년보다 28% 줄었습니다.",
+   "title": "금값 고점 대비 40% 하락에도 국민·신한·우리 금통장 계좌 3.7% 증가",
+   "type": "news",
+   "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217031001",
+   "_id": "n-20261217-kb-gold-account"
+  },
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-17",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울신문",
+   "summary": "KB국민·신한·우리은행의 금통장 계좌 수는 2026년 1월 말 34만1160개에서 12월 14일 35만3652개로 3.7% 늘었습니다. 신한·우리은행의 금통장 보유 중량은 7월 말까지 줄다가 이후 증가해 12월 14일까지 1.6% 늘었습니다.",
+   "title": "금값 고점 대비 40% 하락에도 국민·신한·우리 금통장 계좌 3.7% 증가",
+   "type": "news",
+   "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217031001",
+   "_id": "n-20261217-sh-gold-account"
+  },
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "woori-bank",
+   "date": "2026-12-17",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울신문",
+   "summary": "KB국민·신한·우리은행의 금통장 계좌 수는 2026년 1월 말 34만1160개에서 12월 14일 35만3652개로 3.7% 늘었습니다. 신한·우리은행의 금통장 보유 중량은 7월 말까지 줄다가 이후 증가해 12월 14일까지 1.6% 늘었습니다.",
+   "title": "금값 고점 대비 40% 하락에도 국민·신한·우리 금통장 계좌 3.7% 증가",
+   "type": "news",
+   "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217031001",
+   "_id": "n-20261217-woori-gold-account"
+  },
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "ibk",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "전사",
+   "source": "파이낸스투데이",
+   "summary": "기업은행은 16일 2026 회계연도 결산 배당기준일을 2027년 2월 예정 이사회에서 정해 공시하겠다고 밝혔습니다. 12월 31일 결산기말 주주라도 추후 정하는 기준일에 주식을 보유하지 않으면 배당을 받지 못하며, 이번 공시는 배당 실시 결정 공시가 아닙니다.",
+   "title": "기업은행, 2026 회계연도 배당기준일 2027년 2월 이사회서 결정 공시",
+   "type": "disclosure",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407724",
+   "_id": "d-20261216-ibk-dividend-record"
+  },
   {
    "addedAt": "2026-12-16T08:46:30Z",
    "company": "kb-bank",
@@ -539,6 +591,32 @@
    "_id": "n-20261216-knia-ins-stocks-rebound"
   },
   {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "knia",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "보험사기·안전",
+   "source": "아시아투데이",
+   "summary": "손해보험협회는 16일 국회 교통안전포럼과 함께 '교통안전 시민감시단' 발대식을 열었습니다. 시민 130명이 2027년 1~10월 신호위반·중앙선 침범 등 교통법규 위반을 안전신문고로 신고하고, 과태료 이상 처분 시 건당 5000원(월 10회 한도) 포상금을 받으며 제도 개선 의견도 제안합니다.",
+   "title": "손보협회·국회 교통안전포럼, '교통안전 시민감시단' 130명 출범",
+   "type": "news",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006906",
+   "_id": "n-20261216-knia-traffic-watch"
+  },
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "nh-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "전사",
+   "source": "파이낸셜뉴스",
+   "summary": "농협은행은 15일 한국재정정보원과 함께 한국소아암재단을 방문해 후원금을 전달했습니다. 두 기관은 2021년부터 협약에 따라 취약계층 지원 등 사회공헌 활동을 함께 펼쳐 왔습니다.",
+   "title": "농협은행, 한국재정정보원과 소아암 환아 후원금 전달",
+   "type": "news",
+   "url": "https://www.fnnews.com/news/202612161119331724",
+   "_id": "n-20261216-nh-childhood-cancer"
+  },
+  {
    "addedAt": "2026-12-16T08:46:30Z",
    "company": "nh-bank",
    "date": "2026-12-16",
@@ -550,6 +628,19 @@
    "type": "news",
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514825",
    "_id": "n-20261216-nh-ndolphin-15"
+  },
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "posco-intl",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "전사",
+   "source": "아시아경제",
+   "summary": "포스코홀딩스는 16일 임시이사회에서 독립이사 7명 전원으로 구성된 회장후보추천위원회 운영을 의결하고, 첫 회의에서 유진녕 이사회 의장을 위원장으로 선임했습니다. 장인화 회장은 현직 우선심사제 폐지에 따라 내·외부 후보와 같은 조건으로 연임에 도전하며, 회추위는 5대 역량·13개 세부 기준으로 심사해 2027년 2월 초까지 최종 후보 1인을 추천할 계획입니다. 이계인 포스코인터내셔널 사장 등도 내부 후보로 거론됩니다(세이프머니 12/16).",
+   "title": "포스코홀딩스 회추위 공식 가동…장인화 회장 연임 도전, 유진녕 위원장",
+   "type": "news",
+   "url": "https://view.asiae.co.kr/article/2026121617165236230",
+   "_id": "n-20261216-pi-chair-committee"
   },
   {
    "addedAt": "2026-12-16T08:46:30Z",
@@ -628,6 +719,19 @@
    "type": "news",
    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650187.html",
    "_id": "n-20261216-sh-knps-13yr"
+  },
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-16",
+   "important": false,
+   "segment": "디지털·AI",
+   "source": "아시아투데이",
+   "summary": "신한은행은 은행·증권 연계 서비스 'SOL LINK'의 만 19세 이상 가입 제한을 없애고 '신한 MY 주니어통장'을 연결 상품에 추가하는 개정 약관을 17일부터 적용합니다. 미성년 고객도 신한은행 입출금계좌로 신한투자증권 주식 거래를 할 수 있게 됩니다.",
+   "title": "신한은행, 'SOL LINK' 미성년 고객까지 확대…17일부터 은행·증권 연계",
+   "type": "news",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006864",
+   "_id": "n-20261216-sh-sollink-minor"
   },
   {
    "addedAt": "2026-12-16T08:46:30Z",
@@ -784,6 +888,19 @@
    "type": "news",
    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454324",
    "_id": "n-20261214-ibk-kdb-life-weigh"
+  },
+  {
+   "addedAt": "2026-12-16T22:46:41Z",
+   "company": "ibk",
+   "date": "2026-12-14",
+   "important": false,
+   "segment": "전사",
+   "source": "한국경제",
+   "summary": "기업은행이 병영 독서 캠페인 '한 손에 총, 한 손에 책'에 동참해 육군 수도군단에 도서 5000여 권을 기증했습니다. 나라사랑카드와 비대면 전용관 'IBK군인라운지' 등 장병 맞춤 금융을 운영하며, 월급 관리·금융사기 예방 등 금융교육도 이어갈 계획입니다.",
+   "title": "기업은행, '한총 한책' 동참…육군 수도군단에 도서 5000권 기증",
+   "type": "news",
+   "url": "https://hankyung.com/article/2026121493021",
+   "_id": "n-20261214-ibk-military-books"
   },
   {
    "addedAt": "2026-12-14T08:46:34Z",
