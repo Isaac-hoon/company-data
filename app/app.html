@@ -66,7 +66,7 @@ h2{font-size:17px;margin:22px 0 8px;letter-spacing:-.01em}
 
 /* item rows */
 .list{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.row{position:relative;padding:12px 14px 12px 18px;border-top:1px solid var(--line)}
+.row{position:relative;padding:12px 50px 12px 18px;border-top:1px solid var(--line)}
 .row:first-child{border-top:0}
 .row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--seg,var(--corp))}
 .meta{font-size:12px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
@@ -80,10 +80,21 @@ h2{font-size:17px;margin:22px 0 8px;letter-spacing:-.01em}
 .hook{margin-top:8px;border-left:2px solid var(--mob);padding:4px 0 4px 10px;font-size:13.5px;color:#26324A;background:#F3F5FB}
 .hook b{color:var(--mob);font-weight:600}
 .rowtools{display:flex;gap:10px;margin-top:6px}
-.star{display:inline-flex;align-items:center;gap:4px;border:0;background:none;padding:4px 0;font:inherit;font-size:12.5px;color:var(--ink2);cursor:pointer;flex:none}
-.star .g{font-size:16px;line-height:1}
-.star[aria-pressed="true"]{color:#B67A00;font-weight:600}
-details.card summary .star{margin-left:auto;padding:0 2px}
+.star{position:absolute;top:2px;right:2px;width:46px;height:46px;display:flex;align-items:center;justify-content:center;border:0;background:none;padding:0;font:inherit;color:#8A96A3;cursor:pointer;border-radius:50%;-webkit-tap-highlight-color:transparent;touch-action:manipulation;z-index:1}
+.star .g{font-size:24px;line-height:1}
+.star:active{background:rgba(27,36,48,.08)}
+.star[aria-pressed="true"]{color:#E0A100}
+.row,.issue,.ent{padding-right:50px}
+.ent{position:relative}
+details.card summary{position:relative;padding-right:50px}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.favlink{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);text-decoration:none;font-size:13px;font-weight:600;color:var(--ink)}
+.favlink .g{color:#E0A100;font-size:17px;line-height:1}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 12px);z-index:20;background:#1B2430;color:#fff;border-radius:10px;padding:10px 8px 10px 14px;display:flex;align-items:center;gap:10px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.22);max-width:calc(100% - 24px);white-space:nowrap}
+.toast[hidden]{display:none}
+.toast a{color:#FFD45C;font-weight:700;text-decoration:none;padding:6px 8px}
+.upbar{background:#FFF6DB;border:1px solid #E8CF84;color:#5A4300;border-radius:8px;padding:10px 12px;margin:8px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}
+.upbar[hidden]{display:none}
 .favnote{font-size:12px;color:var(--ink2);margin-top:4px}
 .fx{margin-top:6px;font-size:13.5px;background:#F3F5FB;border-radius:6px;padding:7px 9px;color:#26324A}
 #fav-list .row p.clamp{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
@@ -195,6 +206,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 <main class="wrap">
   <div class="legend" id="legend"></div>
   <div id="status"></div>
+  <div class="upbar" id="upbar" hidden><span id="uptext">새 버전이 준비됐습니다.</span><button type="button" class="btn" id="upapply">지금 적용</button></div>
 
   <section class="view" id="v-brief" aria-labelledby="t-brief">
     <h2 id="t-brief">오늘의 브리핑</h2>
@@ -221,6 +233,17 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
         <p class="note" style="margin:0 0 8px">GitHub 연결 전에도 Claude에 로그인하면 매일 갱신되는 웹 버전을 이 앱 안에서 볼 수 있습니다. 뒤로가기를 누르면 이 화면으로 돌아옵니다.</p>
         <a class="btn" style="display:inline-block;text-decoration:none" href="https://claude.ai/artifact/QiaNyorGCzuTgh4W3brt8K">실시간 웹 버전 열기 (Claude 로그인)</a>
       </div>
+      <h2>개인 데이터</h2>
+      <div class="panel">
+        <p class="note" style="margin:0 0 8px">경험 카드·기여·성장·피드백은 공개 저장소에 올리지 않습니다. Claude가 만들어 준 <b>radar-personal.json</b> 파일을 골라 넣으면 이 기기에만 저장됩니다.</p>
+        <input type="file" id="pfile" accept="application/json,.json" style="font:inherit;font-size:13px;max-width:100%">
+        <p class="note" id="pstat" style="margin:8px 0 0"></p>
+      </div>
+      <h2>앱 버전</h2>
+      <div class="panel">
+        <p class="note" id="verstat" style="margin:0 0 8px"></p>
+        <button type="button" class="btn ghost" id="upcheck">업데이트 확인</button>
+      </div>
     </div>
   </section>
 
@@ -231,7 +254,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
   </section>
 
   <section class="view" id="v-news" hidden aria-labelledby="t-news">
-    <h2 id="t-news">뉴스</h2>
+    <h2 class="hrow"><span id="t-news">뉴스</span><a class="favlink" href="#fav" aria-label="즐겨찾기 탭으로 이동"><span class="g" aria-hidden="true">★</span>즐겨찾기 <span id="news-favcount">0</span></a></h2>
     <input class="search" id="q" type="search" placeholder="제목·요약 검색" aria-label="뉴스 검색">
     <div class="chips" id="news-chips" role="group" aria-label="부문 필터"></div>
     <div class="list" id="news-list"></div>
@@ -277,6 +300,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
   <footer>수집 기준: 공개 기사·회사 발표 자료. 수치는 각 항목의 출처 원문으로 확인하세요.</footer>
 </main>
 
+<div class="toast" id="toast" role="status" hidden><span id="toasttext"></span><a href="#fav" id="toastgo">보기</a></div>
 <nav class="tabs" aria-label="화면 전환">
   <div class="wrap">
     <a href="#brief" data-v="brief"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg>브리핑</a>
@@ -293,6 +317,20 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 /*DATA*/
 (function(){
   "use strict";
+  /*RADAR_APP_MARK*/
+  var APP_BUILD = 2026122102;
+  var APP_BASE = "https://raw.githubusercontent.com/Isaac-hoon/company-data/main/app/";
+  var IS_ARTIFACT = !!(window.claude && typeof window.claude.use==="function");
+  var appCache = null;
+  if (!IS_ARTIFACT){
+    try { appCache = JSON.parse(localStorage.getItem("radar-app")||"null"); } catch(e){ appCache = null; }
+    if (appCache && appCache.build > APP_BUILD && !window.__RADAR_SWAP && typeof appCache.html==="string" && appCache.html.indexOf("RADAR_APP_MARK")>0){
+      window.__RADAR_SWAP = appCache.build;
+      var swap = function(){ document.open(); document.write(appCache.html); document.close(); };
+      if (document.readyState==="loading") document.addEventListener("DOMContentLoaded", swap); else setTimeout(swap, 0);
+      return;
+    }
+  }
   var PALETTE = {"전사":"var(--corp)","철강":"var(--steel)","모빌리티":"var(--mob)","에너지":"var(--energy)","소재·희토류":"var(--mat)","식량·팜":"var(--food)"};
   var EXTRA = ["#2E7D7A","#9A3B5C","#8A6D1F","#4B5FA0","#6B4E3D","#3F7F55"];
   var DEFAULT_CO = {id:"posco-intl", name:"포스코인터내셔널", order:1, segments:["전사","철강","모빌리티","에너지","소재·희토류","식량·팜"], theme:{hdr:"#0A7FC2", ground:"#EDF4F9"}};
@@ -309,7 +347,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
     var tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.setAttribute("content", hdr);
   }
   var VIEWS = ["brief","disclosure","news","video","issues","me","fav"];
-  var MODE = (window.claude && typeof window.claude.use==="function") ? "artifact" : "standalone";
+  var MODE = IS_ARTIFACT ? "artifact" : "standalone";
 
   var state = { companies:[DEFAULT_CO], company:"posco-intl", items:[], issues:[], career:[], meta:{},
     newsSeg:"전체", issueSeg:"전체", meSeg:"전체", sub:"cards", plans:{}, feedback:{}, q:"", stars:{}, favs:{}, favKind:"전체", favLoaded:false, db:null, migrated:false,
@@ -344,12 +382,20 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
   }
   function favSave(){ if (MODE!=="artifact") lsSet("radar-favs", JSON.stringify(state.favs)); }
   function refreshStars(){
-    document.querySelectorAll(".star[data-key]").forEach(function(b){ var on = !!state.favs[b.dataset.key]; b.setAttribute("aria-pressed", String(on)); b.setAttribute("aria-label", on?"즐겨찾기 해제":"즐겨찾기 추가"); b.firstChild.textContent = on?"★":"☆"; b.lastChild.textContent = on?"즐겨찾기됨":"즐겨찾기"; });
+    document.querySelectorAll(".star[data-key]").forEach(function(b){ var on = !!state.favs[b.dataset.key]; b.setAttribute("aria-pressed", String(on)); b.setAttribute("aria-label", on?"즐겨찾기 해제":"즐겨찾기 추가"); b.firstChild.textContent = on?"★":"☆"; });
   }
-  function setFav(f, on){
+  var toastTimer = null;
+  function toast(text, showGo){
+    var t = document.getElementById("toast"); if (!t) return;
+    document.getElementById("toasttext").textContent = text;
+    document.getElementById("toastgo").hidden = !showGo;
+    t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.hidden = true; }, 2600);
+  }
+  function setFav(f, on, silent){
     var prev = state.favs[f.key];
     if (on) state.favs[f.key] = favClean(f); else delete state.favs[f.key];
     favSave(); refreshStars(); renderFav();
+    if (!silent) toast(on ? "즐겨찾기에 추가했습니다" : "즐겨찾기에서 뺐습니다", on && (location.hash||"")!=="#fav");
     if (MODE==="artifact" && state.db){
       var ref = state.db.collection("favorites").doc(favId(f.key));
       var p = on ? ref.set(state.favs[f.key]) : ref.delete();
@@ -363,13 +409,13 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
     var on = !!state.favs[f.key];
     return h("button",{class:"star",type:"button","data-key":f.key,"aria-pressed":String(on),"aria-label":on?"즐겨찾기 해제":"즐겨찾기 추가",
       onclick:function(e){ e.preventDefault(); e.stopPropagation(); setFav(f, !state.favs[f.key]); }},
-      [h("span",{class:"g","aria-hidden":"true",text:on?"★":"☆"}), h("span",{text:on?"즐겨찾기됨":"즐겨찾기"})]);
+      [h("span",{class:"g","aria-hidden":"true",text:on?"★":"☆"})]);
   }
   function migrateStars(){
     if (state.migrated || !state.favLoaded || !state.loaded.items) return;
     state.migrated = true;
     var ids = Object.keys(state.stars||{}); if (!ids.length) return;
-    state.items.forEach(function(it){ if (state.stars[it._id] && !state.favs["item:"+it._id]) setFav(favItem(it), true); });
+    state.items.forEach(function(it){ if (state.stars[it._id] && !state.favs["item:"+it._id]) setFav(favItem(it), true, true); });
     state.stars = {}; lsSet("radar-stars","{}");
   }
 
@@ -427,7 +473,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
       h("h3",null,[ url ? h("a",{href:url,rel:"noopener",text:str(it.title)}) : document.createTextNode(str(it.title)) ]),
       it.summary? h("p",{text:str(it.summary)}) : null,
       it.careerHook? h("div",{class:"hook"},[h("b",{text:"내 경험과 연결 "}), str(it.careerHook)]) : null,
-      h("div",{class:"rowtools"},[ starBtn(favItem(it)) ])
+      starBtn(favItem(it))
     ]);
   }
   function fill(id, rows, emptyText){
@@ -508,6 +554,10 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
     box.hidden = false;
     var src = lsGet("radar-src", "") || (window.RADAR_DEFAULT_SRC||"");
     document.getElementById("src").value = src;
+    var vs = document.getElementById("verstat");
+    if (vs) vs.textContent = "현재 버전 "+APP_BUILD+(window.__RADAR_SWAP ? " (자동 업데이트로 적용됨)" : "")+(state.upNote? " · "+state.upNote : "");
+    var ps = document.getElementById("pstat");
+    if (ps) ps.textContent = state.personalNote || (state.career.length ? "경험 카드 "+state.career.length+"개가 들어 있습니다." : "아직 개인 데이터가 없습니다.");
     var st = document.getElementById("srcstat");
     st.textContent = state.live.note || (src ? "" : "데이터 주소가 없어 앱에 들어 있는 "+fmtSnap()+" 기준 데이터를 보여주고 있습니다.");
   }
@@ -542,7 +592,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
         return h("div",{class:"issue",style:"--seg:"+segColor(x.segment)},[
           h("div",{class:"meta"},[ h("span",{class:"seg",text:str(x.segment)}), x.status? h("span",{class:"stat",text:str(x.status)}) : null, x.updated? h("span",{text:fmtDate(x.updated)+" 기준"}) : null ]),
           h("h3",{text:str(x.title)}), dl, srcs,
-          h("div",{class:"rowtools"},[ starBtn(favIssue(x)) ])
+          starBtn(favIssue(x))
         ]);
       });
     fill("issue-list", rows, "정리된 이슈가 없습니다.");
@@ -579,7 +629,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
       e.detail? h("div",{text:str(e.detail)}) : null,
       e.action? h("div",{class:"act",text:str(e.action)}) : null,
       e.basis? h("div",{class:"basis",text:"근거: "+str(e.basis)}) : null,
-      opts.fav? h("div",{class:"rowtools"},[ starBtn(opts.fav) ]) : null
+      opts.fav? starBtn(opts.fav) : null
     ]);
   }
   function renderSub(){
@@ -623,6 +673,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
         onclick:function(){ if (c.id===state.company) return; state.company = c.id; lsSet("radar-company", c.id); state.newsSeg = state.issueSeg = state.meSeg = "전체"; renderAll(); }}));
     });
     var mine = all.filter(function(f){ return f.company===state.company; });
+    var nc = document.getElementById("news-favcount"); if (nc) nc.textContent = String(mine.length);
     var cnt = {}; mine.forEach(function(f){ var g = favGroup(f.kind); cnt[g] = (cnt[g]||0)+1; });
     if (state.favKind!=="전체" && !cnt[state.favKind]) state.favKind = "전체";
     var kb = document.getElementById("fav-kind"); kb.textContent = "";
@@ -653,7 +704,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
           h("h3",null,[ u ? h("a",{href:u,rel:"noopener",text:str(d.title)}) : document.createTextNode(str(d.title)) ]),
           d.summary? h("p",{class:"clamp",title:"눌러서 펼치기",text:str(d.summary),onclick:function(){ this.classList.toggle("clamp"); }}) : null,
           f.extra? h("div",{class:"fx",text:str(f.extra)}) : null,
-          h("div",{class:"rowtools"},[ starBtn(f), at? h("span",{class:"favnote",text:fmtDate(new Date(at+9*3600000).toISOString())+" 저장"}) : null ])
+          starBtn(f), at? h("div",{class:"favnote",text:fmtDate(new Date(at+9*3600000).toISOString())+" 저장"}) : null
         ]));
       });
       box.appendChild(b);
@@ -684,6 +735,48 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
   function startStandalone(){
     applyBundle(window.RADAR_SNAPSHOT, window.RADAR_CAREER);
     var P = window.RADAR_PERSONAL || {}; state.plans = P.plans || {}; state.feedback = P.feedback || {};
+    var LP = null; try { LP = JSON.parse(lsGet("radar-personal","null")); } catch(e){}
+    if (LP && typeof LP==="object"){ if (Array.isArray(LP.career)) state.career = LP.career; if (LP.plans) state.plans = LP.plans; if (LP.feedback) state.feedback = LP.feedback; state.loaded.career = true;
+      state.personalNote = "가져온 개인 데이터 사용 중"+(LP.exportedAt? " ("+fmtDate(LP.exportedAt)+" 기준)" : ""); }
+    document.getElementById("pfile").addEventListener("change", function(e){
+      var f = e.target.files && e.target.files[0]; if (!f) return;
+      var rd = new FileReader();
+      rd.onload = function(){
+        try {
+          var d = JSON.parse(rd.result);
+          if (!d || (!Array.isArray(d.career) && !d.plans && !d.feedback)) throw new Error("형식");
+          lsSet("radar-personal", JSON.stringify(d));
+          if (Array.isArray(d.career)) state.career = d.career; state.plans = d.plans || {}; state.feedback = d.feedback || {}; state.loaded.career = true;
+          state.personalNote = "가져왔습니다: 경험 카드 "+(d.career||[]).length+"개, 기여·성장 "+Object.keys(d.plans||{}).length+"개 기업";
+        } catch(err){ state.personalNote = "파일을 읽지 못했습니다. radar-personal.json 파일이 맞는지 확인하세요."; }
+        renderAll();
+      };
+      rd.readAsText(f);
+    });
+    function checkUpdate(manual){
+      if (manual){ state.upNote = "확인 중…"; renderSettings(); }
+      var have = Math.max(APP_BUILD, (appCache && appCache.build) || 0);
+      fetch(APP_BASE+"version.json?t="+Date.now(), {cache:"no-store"})
+        .then(function(r){ if (!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+        .then(function(v){
+          var b = v && +v.build;
+          if (!b || b <= have){ if (manual){ state.upNote = "최신 버전입니다"; renderSettings(); } return; }
+          return fetch(APP_BASE+"app.html?t="+Date.now(), {cache:"no-store"})
+            .then(function(r){ if (!r.ok) throw new Error("HTTP "+r.status); return r.text(); })
+            .then(function(html){
+              if (html.indexOf("RADAR_APP_MARK")<0 || html.indexOf("APP_BUILD = "+b+";")<0) throw new Error("파일 확인 실패");
+              lsSet("radar-app", JSON.stringify({build:b, html:html, at:Date.now()}));
+              appCache = {build:b};
+              state.upNote = b+" 버전 받음";
+              document.getElementById("uptext").textContent = "새 버전이 준비됐습니다"+(v.note? ": "+str(v.note) : ".");
+              document.getElementById("upbar").hidden = false; renderSettings();
+            });
+        })
+        .catch(function(e){ if (manual){ state.upNote = "확인 실패 ("+(e&&e.message||"네트워크")+")"; renderSettings(); } });
+    }
+    document.getElementById("upapply").addEventListener("click", function(){ location.reload(); });
+    document.getElementById("upcheck").addEventListener("click", function(){ checkUpdate(true); });
+    setTimeout(function(){ checkUpdate(false); }, 1500);
     try { state.favs = JSON.parse(lsGet("radar-favs","{}")) || {}; } catch(e){ state.favs = {}; }
     state.favLoaded = true; migrateStars();
     state.live = {kind:"bundled", note:""};
