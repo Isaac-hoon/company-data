@@ -318,7 +318,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 (function(){
   "use strict";
   /*RADAR_APP_MARK*/
-  var APP_BUILD = 2026122103;
+  var APP_BUILD = 2026122104;
   var APP_BASE = "https://raw.githubusercontent.com/Isaac-hoon/company-data/main/app/";
   var IS_ARTIFACT = !!(window.claude && typeof window.claude.use==="function");
   var appCache = null;
@@ -755,7 +755,11 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
       };
       rd.readAsText(f);
     });
+    var bootAt = Date.now(), userActed = false, lastCheck = 0;
+    ["pointerdown","keydown","scroll"].forEach(function(ev){ window.addEventListener(ev, function(){ userActed = true; }, {once:true, passive:true}); });
+    document.addEventListener("visibilitychange", function(){ if (document.visibilityState==="visible" && Date.now()-lastCheck > 10*60*1000) checkUpdate(false); });
     function checkUpdate(manual){
+      lastCheck = Date.now();
       if (manual){ state.upNote = "확인 중…"; renderSettings(); }
       var have = Math.max(APP_BUILD, (appCache && appCache.build) || 0);
       fetch(APP_BASE+"version.json?t="+Date.now(), {cache:"no-store"})
@@ -770,6 +774,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
               lsSet("radar-app", JSON.stringify({build:b, html:html, at:Date.now()}));
               appCache = {build:b};
               state.upNote = b+" 버전 받음";
+              if (!manual && !userActed && Date.now()-bootAt < 15000){ location.reload(); return; }
               document.getElementById("uptext").textContent = "새 버전이 준비됐습니다"+(v.note? ": "+str(v.note) : ".");
               document.getElementById("upbar").hidden = false; renderSettings();
             });
