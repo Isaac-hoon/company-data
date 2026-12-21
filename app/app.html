@@ -235,9 +235,15 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
       </div>
       <h2>개인 데이터</h2>
       <div class="panel">
-        <p class="note" style="margin:0 0 8px">경험 카드·기여·성장·피드백은 공개 저장소에 올리지 않습니다. Claude가 만들어 준 <b>radar-personal.json</b> 파일을 골라 넣으면 이 기기에만 저장됩니다.</p>
-        <input type="file" id="pfile" accept="application/json,.json" style="font:inherit;font-size:13px;max-width:100%">
-        <p class="note" id="pstat" style="margin:8px 0 0"></p>
+        <p class="note" style="margin:0 0 8px">경험 카드·기여·성장·피드백은 암호화된 상태로만 저장소에 올라갑니다. <b>동기화 키</b>를 한 번 입력하면 앱을 열 때마다 최신 내용을 자동으로 받아 이 기기에서 풉니다.</p>
+        <form id="keyform" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px">
+          <input class="search" id="synckey" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX" aria-label="동기화 키" style="flex:1;min-width:200px;margin:0;font-size:14px;letter-spacing:.04em">
+          <button type="submit" class="btn">저장하고 받기</button>
+        </form>
+        <p class="note" id="pstat" style="margin:6px 0 10px"></p>
+        <details><summary class="note" style="cursor:pointer;margin:0">파일로 직접 넣기</summary>
+          <input type="file" id="pfile" accept="application/json,.json" style="font:inherit;font-size:13px;max-width:100%;margin-top:8px">
+        </details>
       </div>
       <h2>앱 버전</h2>
       <div class="panel">
@@ -318,8 +324,9 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 (function(){
   "use strict";
   /*RADAR_APP_MARK*/
-  var APP_BUILD = 2026122104;
+  var APP_BUILD = 2026122105;
   var APP_BASE = "https://raw.githubusercontent.com/Isaac-hoon/company-data/main/app/";
+  var PERSONAL_SRC = "https://raw.githubusercontent.com/Isaac-hoon/company-data/main/personal.enc.json";
   var IS_ARTIFACT = !!(window.claude && typeof window.claude.use==="function");
   var appCache = null;
   if (!IS_ARTIFACT){
@@ -557,7 +564,8 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
     var vs = document.getElementById("verstat");
     if (vs) vs.textContent = "현재 버전 "+APP_BUILD+(window.__RADAR_SWAP ? " (자동 업데이트로 적용됨)" : "")+(state.upNote? " · "+state.upNote : "");
     var ps = document.getElementById("pstat");
-    if (ps) ps.textContent = state.personalNote || (state.career.length ? "경험 카드 "+state.career.length+"개가 들어 있습니다." : "아직 개인 데이터가 없습니다.");
+    if (ps) ps.textContent = state.personalNote || (lsGet("radar-sync-key","") ? "동기화 키 저장됨 · 경험 카드 "+state.career.length+"개" : (state.career.length ? "경험 카드 "+state.career.length+"개가 들어 있습니다. 동기화 키를 넣으면 자동으로 갱신됩니다." : "아직 개인 데이터가 없습니다. 동기화 키를 입력하세요."));
+    var sk = document.getElementById("synckey"); if (sk && lsGet("radar-sync-key","")) sk.placeholder = "저장됨 (바꾸려면 새 키 입력)";
     var st = document.getElementById("srcstat");
     st.textContent = state.live.note || (src ? "" : "데이터 주소가 없어 앱에 들어 있는 "+fmtSnap()+" 기준 데이터를 보여주고 있습니다.");
   }
@@ -758,6 +766,47 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
     var bootAt = Date.now(), userActed = false, lastCheck = 0;
     ["pointerdown","keydown","scroll"].forEach(function(ev){ window.addEventListener(ev, function(){ userActed = true; }, {once:true, passive:true}); });
     document.addEventListener("visibilitychange", function(){ if (document.visibilityState==="visible" && Date.now()-lastCheck > 10*60*1000) checkUpdate(false); });
+    function b64(s){ var bin = atob(s), u = new Uint8Array(bin.length); for (var i=0;i<bin.length;i++) u[i] = bin.charCodeAt(i); return u; }
+    function normKey(k){ return str(k).replace(/[^0-9A-Za-z]/g,"").toUpperCase(); }
+    function decryptPersonal(key, env){
+      if (!(window.crypto && crypto.subtle)) return Promise.reject(new Error("이 기기에서 복호화를 지원하지 않습니다"));
+      var te = new TextEncoder();
+      return crypto.subtle.importKey("raw", te.encode(normKey(key)), "PBKDF2", false, ["deriveKey"])
+        .then(function(base){ return crypto.subtle.deriveKey({name:"PBKDF2", salt:b64(env.salt), iterations:+env.iter||150000, hash:"SHA-256"}, base, {name:"AES-GCM", length:256}, false, ["decrypt"]); })
+        .then(function(k){ return crypto.subtle.decrypt({name:"AES-GCM", iv:b64(env.iv)}, k, b64(env.ct)); })
+        .then(function(buf){ return JSON.parse(new TextDecoder().decode(buf)); });
+    }
+    function applyPersonal(d, note){
+      if (!d || (!Array.isArray(d.career) && !d.plans && !d.feedback)) throw new Error("형식");
+      lsSet("radar-personal", JSON.stringify(d));
+      if (Array.isArray(d.career)) state.career = d.career; state.plans = d.plans || {}; state.feedback = d.feedback || {}; state.loaded.career = true;
+      state.personalNote = note;
+    }
+    var pBusy = false;
+    function syncPersonal(manual){
+      var key = lsGet("radar-sync-key","");
+      if (!key || pBusy) return; pBusy = true;
+      if (manual){ state.personalNote = "받는 중…"; renderSettings(); }
+      fetch(PERSONAL_SRC+"?t="+Date.now(), {cache:"no-store"})
+        .then(function(r){ if (!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+        .then(function(env){
+          var cur = null; try { cur = JSON.parse(lsGet("radar-personal","null")); } catch(e){}
+          if (!manual && cur && cur.exportedAt && env.exportedAt && cur.exportedAt >= env.exportedAt) return null;
+          return decryptPersonal(key, env).then(function(d){
+            applyPersonal(d, "자동 동기화됨 ("+fmtDate(d.exportedAt||env.exportedAt)+" 기준, 경험 카드 "+(d.career||[]).length+"개)");
+            renderAll();
+          }, function(){ throw new Error("동기화 키가 맞지 않습니다"); });
+        })
+        .catch(function(e){ state.personalNote = "개인 데이터 받기 실패: "+(e&&e.message||"네트워크 오류"); renderSettings(); })
+        .then(function(){ pBusy = false; });
+    }
+    document.getElementById("keyform").addEventListener("submit", function(e){
+      e.preventDefault(); var v = document.getElementById("synckey").value;
+      if (normKey(v).length < 16){ state.personalNote = "동기화 키를 끝까지 입력하세요."; renderSettings(); return; }
+      lsSet("radar-sync-key", v.trim()); document.getElementById("synckey").value = ""; syncPersonal(true);
+    });
+    setTimeout(function(){ syncPersonal(false); }, 800);
+    document.addEventListener("visibilitychange", function(){ if (document.visibilityState==="visible") syncPersonal(false); });
     function checkUpdate(manual){
       lastCheck = Date.now();
       if (manual){ state.upNote = "확인 중…"; renderSettings(); }
