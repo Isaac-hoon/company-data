@@ -318,7 +318,7 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 (function(){
   "use strict";
   /*RADAR_APP_MARK*/
-  var APP_BUILD = 2026122102;
+  var APP_BUILD = 2026122103;
   var APP_BASE = "https://raw.githubusercontent.com/Isaac-hoon/company-data/main/app/";
   var IS_ARTIFACT = !!(window.claude && typeof window.claude.use==="function");
   var appCache = null;
@@ -600,15 +600,17 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
   function renderCareer(){
     chips("me-chips","meSeg");
     var box = document.getElementById("career-list"); box.textContent="";
-    var cards = state.career.slice().sort(function(a,b){ return (a.order||99)-(b.order||99); })
-      .filter(function(c){ if (state.meSeg==="전체") return true; return (Array.isArray(c.links)?c.links:[]).some(function(l){ return l.segment===state.meSeg; }); });
+    function coLinks(c){ return (Array.isArray(c.links)?c.links:[]).filter(function(l){ return (l.company||"posco-intl")===state.company; }); }
+    var cards = state.career.slice().sort(function(a,b){ var la = coLinks(a).length?0:1, lb = coLinks(b).length?0:1; return la-lb || (a.order||99)-(b.order||99); })
+      .filter(function(c){ if (state.meSeg==="전체") return true; return coLinks(c).some(function(l){ return l.segment===state.meSeg; }); });
     if (!cards.length){ box.appendChild(h("div",{class:"status",text: state.loaded.career ? "이 부문과 연결된 경험 카드가 없습니다." : "경험 카드를 불러오는 중입니다."})); return; }
     cards.forEach(function(c){
-      var links = Array.isArray(c.links)?c.links:[];
+      var links = coLinks(c);
       var sg = []; links.forEach(function(l){ if (sg.indexOf(l.segment)<0) sg.push(l.segment); });
       var body = h("div",{class:"cbody"});
       if (Array.isArray(c.facts) && c.facts.length){ body.appendChild(h("h4",{text:"내가 한 일"})); body.appendChild(h("ul",null,c.facts.map(function(f){ return h("li",{text:str(f)}); }))); }
-      if (links.length){ body.appendChild(h("h4",{text:"연결되는 회사 이슈"}));
+      if (!links.length) body.appendChild(h("div",{class:"caution",text:curCo().name+" 이슈와 연결한 내용은 아직 없습니다."}));
+      if (links.length){ body.appendChild(h("h4",{text:"연결되는 "+curCo().name+" 이슈"}));
         links.forEach(function(l){ body.appendChild(h("div",{class:"link",style:"--seg:"+segColor(l.segment)},[ h("div",{class:"t"},[h("i",{text:str(l.segment)+" "}), str(l.issue)]), l.angle? h("div",{text:str(l.angle)}) : null ])); }); }
       if (c.say){ body.appendChild(h("h4",{text:"면접에서 이렇게 말하기 (제안)"})); body.appendChild(h("div",{class:"say",text:str(c.say)})); }
       if (Array.isArray(c.questions) && c.questions.length){ body.appendChild(h("h4",{text:"예상 질문"})); body.appendChild(h("ul",null,c.questions.map(function(q){ return h("li",{text:str(q)}); }))); }
