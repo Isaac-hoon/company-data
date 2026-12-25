@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:37:40Z",
+ "generatedAt": "2026-12-25T08:46:18Z",
  "companies": [
   {
    "id": "ibk",
@@ -201,7 +201,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -257,7 +257,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -313,7 +313,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "lges": {
@@ -369,7 +369,7 @@
      "value": "35~40% (보조금 포함, 상향)"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -419,7 +419,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -475,7 +475,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -531,7 +531,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -581,11 +581,37 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-24T22:46:27Z",
+   "lastUpdated": "2026-12-25T08:46:18Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-25T08:46:18Z",
+   "company": "knia",
+   "date": "2026-12-25",
+   "important": false,
+   "segment": "디지털·데이터",
+   "source": "보험저널",
+   "summary": "KB손해보험이 2027년 1월 1일자 조직개편·임원인사를 24일 발표했습니다. AX와 미래 성장전략을 이끌 경영전략부문(CSO)을 신설해 AI데이터본부를 두고, 디지털사업부문에 사이버보안센터와 IT본부를 추가했습니다.",
+   "title": "KB손보, AX 중심 조직개편…경영전략부문 신설·AI데이터본부 편제",
+   "type": "news",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34682",
+   "_id": "n-20261225-knia-kbins-ax-org"
+  },
+  {
+   "addedAt": "2026-12-25T08:46:18Z",
+   "company": "ibk",
+   "date": "2026-12-24",
+   "important": true,
+   "segment": "정책금융·건전성",
+   "source": "뉴스핌",
+   "summary": "유일광 전무이사를 포용금융 최고책임자(CIFO)로 지정해 포용금융 전략·사업·성과관리를 총괄하게 했습니다. '희망On-IBK 프로젝트'로 2030년까지 30조원 이상을 공급할 계획이며, 1조원 규모 'IBK 착한금리 포용대출', IBK미소금융재단 최대 1000억원 추가 출연, 'IBK 소상공인 더드림 패키지' 2조원 확대 등을 포함합니다.",
+   "title": "IBK기업은행, 포용금융 최고책임자(CIFO) 지정…2030년까지 30조원 공급",
+   "type": "news",
+   "url": "https://www.newspim.com/news/view/20261224000466",
+   "_id": "n-20261224-ibk-cifo"
+  },
   {
    "addedAt": "2026-12-24T08:46:24Z",
    "company": "kb-bank",
@@ -611,6 +637,19 @@
    "type": "news",
    "url": "https://www.newstomato.com/ReadNews.aspx?no=1325334",
    "_id": "n-20261224-kb-youth-ladder"
+  },
+  {
+   "addedAt": "2026-12-25T08:46:18Z",
+   "company": "knia",
+   "date": "2026-12-24",
+   "important": false,
+   "segment": "손해보험 산업",
+   "source": "브릿지경제",
+   "summary": "올해 생명·손해보험사가 받은 배타적사용권은 40건으로 생보 25건, 손보 15건입니다. 손보사 중에서는 한화손해보험이 7건으로 가장 많았습니다.",
+   "title": "'보험 특허'로 본 2026년…배타적사용권 생보 늘고 손보 줄어",
+   "type": "news",
+   "url": "https://www.viva100.com/article/20261223500727",
+   "_id": "n-20261224-knia-exclusive-rights"
   },
   {
    "addedAt": "2026-12-24T08:46:24Z",
@@ -795,6 +834,19 @@
    "_id": "n-20261223-kb-bok-fsr"
   },
   {
+   "addedAt": "2026-12-25T08:46:18Z",
+   "company": "kb-bank",
+   "date": "2026-12-23",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "이투데이",
+   "summary": "5대 은행 가계대출 잔액은 787조9119억원으로 2025년 말 대비 20조2338억원(2.64%) 늘었습니다. 당국은 연말 목표 초과분에 대한 페널티·인센티브를 검토 중이며, 기존 규정상 초과분의 100~110%를 이듬해 순증 한도에서 차감합니다. 국민은행은 주담대 최대 한도를 6억원에서 3억원으로 낮췄습니다.",
+   "title": "새해 대출 한도 리셋에도 은행권 '총량 페널티' 변수",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2664136",
+   "_id": "n-20261223-kb-quota-penalty"
+  },
+  {
    "addedAt": "2026-12-23T08:46:16Z",
    "company": "kb-bank",
    "date": "2026-12-23",
@@ -886,6 +938,19 @@
    "_id": "n-20261223-nh-bok-fsr"
   },
   {
+   "addedAt": "2026-12-25T08:46:18Z",
+   "company": "nh-bank",
+   "date": "2026-12-23",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "이투데이",
+   "summary": "5대 은행 가계대출 잔액은 787조9119억원으로 2025년 말 대비 20조2338억원(2.64%) 늘었습니다. 당국은 연말 목표 초과분에 대한 페널티·인센티브를 검토 중이며, 기존 규정상 초과분의 100~110%를 이듬해 순증 한도에서 차감합니다.",
+   "title": "새해 대출 한도 리셋에도 은행권 '총량 페널티' 변수",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2664136",
+   "_id": "n-20261223-nh-quota-penalty"
+  },
+  {
    "addedAt": "2026-12-23T08:46:16Z",
    "company": "nh-bank",
    "date": "2026-12-23",
@@ -962,6 +1027,32 @@
    "type": "news",
    "url": "https://lcnews.co.kr/news/articleView.html?idxno=213585",
    "_id": "n-20261223-sh-defense-guarantee"
+  },
+  {
+   "addedAt": "2026-12-25T08:46:18Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-23",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "이투데이",
+   "summary": "5대 은행 가계대출 잔액은 787조9119억원으로 2025년 말 대비 20조2338억원(2.64%) 늘었습니다. 당국은 연말 목표 초과분에 대한 페널티·인센티브를 검토 중이며, 기존 규정상 초과분의 100~110%를 이듬해 순증 한도에서 차감합니다.",
+   "title": "새해 대출 한도 리셋에도 은행권 '총량 페널티' 변수",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2664136",
+   "_id": "n-20261223-sh-quota-penalty"
+  },
+  {
+   "addedAt": "2026-12-25T08:46:18Z",
+   "company": "woori-bank",
+   "date": "2026-12-23",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "이투데이",
+   "summary": "5대 은행 가계대출 잔액은 787조9119억원으로 2025년 말 대비 20조2338억원(2.64%) 늘었습니다. 당국은 연말 목표 초과분에 대한 페널티·인센티브를 검토 중이며, 기존 규정상 초과분의 100~110%를 이듬해 순증 한도에서 차감합니다.",
+   "title": "새해 대출 한도 리셋에도 은행권 '총량 페널티' 변수",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2664136",
+   "_id": "n-20261223-woori-quota-penalty"
   },
   {
    "addedAt": "2026-12-22T22:46:16Z",
