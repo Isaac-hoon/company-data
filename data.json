@@ -1,43 +1,28 @@
 {
- "generatedAt": "2026-12-25T22:46:32Z",
+ "generatedAt": "2026-12-25T23:37:45Z",
  "companies": [
   {
-   "id": "posco-intl",
-   "name": "포스코인터내셔널",
-   "order": 1,
+   "id": "ibk",
+   "name": "IBK기업은행",
+   "group": "금융권",
+   "order": 14,
    "segments": [
     "전사",
-    "철강",
-    "모빌리티",
-    "에너지",
-    "소재·희토류",
-    "식량·팜"
+    "중소기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "정책금융·건전성"
    ],
    "theme": {
-    "ground": "#EDF4F9",
-    "hdr": "#0A7FC2"
-   }
-  },
-  {
-   "id": "lges",
-   "name": "LG에너지솔루션",
-   "order": 2,
-   "segments": [
-    "전사",
-    "EV 배터리",
-    "ESS",
-    "북미·정책",
-    "원자재·공급망",
-    "차세대·기술"
-   ],
-   "theme": {
-    "ground": "#FBEEF2",
-    "hdr": "#A50034"
+    "ground": "#EEF3FA",
+    "hdr": "#0B5BAA"
    }
   },
   {
    "id": "kb-bank",
    "name": "KB국민은행",
+   "group": "금융권",
    "order": 11,
    "segments": [
     "전사",
@@ -53,25 +38,45 @@
    }
   },
   {
-   "id": "shinhan-bank",
-   "name": "신한은행",
-   "order": 12,
+   "id": "knia",
+   "name": "손해보험협회",
+   "group": "보험·협회",
+   "order": 21,
    "segments": [
     "전사",
-    "기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "건전성·규제"
+    "손해보험 산업",
+    "제도·감독",
+    "소비자보호",
+    "보험사기·안전",
+    "디지털·데이터"
    ],
    "theme": {
-    "ground": "#EEF2FD",
-    "hdr": "#0046FF"
+    "ground": "#EEF1F6",
+    "hdr": "#1F3A6B"
+   }
+  },
+  {
+   "id": "lges",
+   "name": "LG에너지솔루션",
+   "group": "제조·배터리",
+   "order": 2,
+   "segments": [
+    "전사",
+    "EV 배터리",
+    "ESS",
+    "북미·정책",
+    "원자재·공급망",
+    "차세대·기술"
+   ],
+   "theme": {
+    "ground": "#FBEEF2",
+    "hdr": "#A50034"
    }
   },
   {
    "id": "nh-bank",
    "name": "NH농협은행",
+   "group": "금융권",
    "order": 13,
    "segments": [
     "전사",
@@ -88,25 +93,45 @@
    }
   },
   {
-   "id": "ibk",
-   "name": "IBK기업은행",
-   "order": 14,
+   "id": "posco-intl",
+   "name": "포스코인터내셔널",
+   "group": "종합상사",
+   "order": 1,
    "segments": [
     "전사",
-    "중소기업금융",
+    "철강",
+    "모빌리티",
+    "에너지",
+    "소재·희토류",
+    "식량·팜"
+   ],
+   "theme": {
+    "ground": "#EDF4F9",
+    "hdr": "#0A7FC2"
+   }
+  },
+  {
+   "id": "shinhan-bank",
+   "name": "신한은행",
+   "group": "금융권",
+   "order": 12,
+   "segments": [
+    "전사",
+    "기업금융",
     "가계·리테일",
     "글로벌",
     "디지털·AI",
-    "정책금융·건전성"
+    "건전성·규제"
    ],
    "theme": {
-    "ground": "#EEF3FA",
-    "hdr": "#0B5BAA"
+    "ground": "#EEF2FD",
+    "hdr": "#0046FF"
    }
   },
   {
    "id": "woori-bank",
    "name": "우리은행",
+   "group": "금융권",
    "order": 15,
    "segments": [
     "전사",
@@ -119,23 +144,6 @@
    "theme": {
     "ground": "#EDF5FB",
     "hdr": "#0A82C8"
-   }
-  },
-  {
-   "id": "knia",
-   "name": "손해보험협회",
-   "order": 21,
-   "segments": [
-    "전사",
-    "손해보험 산업",
-    "제도·감독",
-    "소비자보호",
-    "보험사기·안전",
-    "디지털·데이터"
-   ],
-   "theme": {
-    "ground": "#EEF1F6",
-    "hdr": "#1F3A6B"
    }
   }
  ],
