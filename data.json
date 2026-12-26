@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:37:45Z",
+ "generatedAt": "2026-12-26T08:46:31Z",
  "companies": [
   {
    "id": "ibk",
@@ -201,7 +201,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -257,7 +257,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -313,7 +313,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "lges": {
@@ -369,7 +369,7 @@
      "value": "35~40% (보조금 포함, 상향)"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -419,7 +419,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -475,7 +475,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -531,7 +531,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -581,11 +581,24 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-25T22:46:32Z",
+   "lastUpdated": "2026-12-26T08:46:31Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-26T08:46:31Z",
+   "company": "knia",
+   "date": "2026-12-25",
+   "important": false,
+   "segment": "소비자보호",
+   "source": "이투데이",
+   "summary": "내년 자동차보험료는 평균 1% 안팎 인하가 거론되나 확정한 보험사는 없습니다. DB손해보험은 마일리지 할인율을 3000km 27%→29.6%, 1만km 17%→13.2%, 1만5000km 8%→3.2%로 바꿨고, 현대해상은 26일 이후 책임개시 계약부터 안전운전 할인율(티맵 90점 구간 11.9%→11.3%)을 조정합니다.",
+   "title": "내년 車보험료 인하 논의 속 손보사 할인특약 개편…갱신 전 확인 필요",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2665168",
+   "_id": "n-20261225-knia-auto-discount"
+  },
   {
    "addedAt": "2026-12-25T22:46:32Z",
    "company": "knia",
@@ -821,6 +834,19 @@
    "_id": "n-20261224-woori-5ceo-done"
   },
   {
+   "addedAt": "2026-12-26T08:46:31Z",
+   "company": "woori-bank",
+   "date": "2026-12-24",
+   "important": false,
+   "segment": "기업금융",
+   "source": "딜사이트경제TV",
+   "summary": "우리은행이 더본코리아와 상생협력 업무협약을 맺고 지역신용보증재단 보증과 연계한 대출로 외식 소상공인을 지원합니다.",
+   "title": "우리은행, 더본코리아와 지역 외식 소상공인 금융지원 협약",
+   "type": "news",
+   "url": "https://news.dealsitetv.com/articles/180493",
+   "_id": "n-20261224-woori-theborn"
+  },
+  {
    "addedAt": "2026-12-24T08:46:24Z",
    "company": "woori-bank",
    "date": "2026-12-24",
@@ -832,6 +858,19 @@
    "type": "news",
    "url": "https://www.newstomato.com/ReadNews.aspx?no=1325334",
    "_id": "n-20261224-woori-youth-ladder"
+  },
+  {
+   "addedAt": "2026-12-26T08:46:31Z",
+   "company": "posco-intl",
+   "date": "2026-12-23",
+   "important": true,
+   "segment": "에너지",
+   "source": "톱스타뉴스",
+   "summary": "인니 안다만 3개 광구 보유법인 인수와 관련한 지급보증 한도는 1억9300만달러(고정가 1억2000만달러+정산 예상 최대 7300만달러), 공시 환율 기준 2607억440만원으로 자기자본의 3.3%입니다. 2029년 가스 생산이 목표이며, 1~9월 에너지 부문 영업이익은 6401억원으로 연결 영업이익의 53.91%입니다.",
+   "title": "안다만 가스전 인수 지급보증 1억9300만달러(2607억원) 공시",
+   "type": "disclosure",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307786",
+   "_id": "d-20261223-pi-andaman-guarantee"
   },
   {
    "addedAt": "2026-12-23T22:46:20Z",
