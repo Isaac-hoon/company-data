@@ -1,64 +1,26 @@
 {
- "generatedAt": "2026-12-27T09:37:42Z",
+ "generatedAt": "2026-12-27T22:46:17Z",
  "companies": [
   {
-   "id": "ibk",
-   "name": "IBK기업은행",
-   "group": "금융권",
-   "order": 14,
+   "id": "posco-intl",
+   "name": "포스코인터내셔널",
+   "order": 1,
    "segments": [
     "전사",
-    "중소기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "정책금융·건전성"
+    "철강",
+    "모빌리티",
+    "에너지",
+    "소재·희토류",
+    "식량·팜"
    ],
    "theme": {
-    "ground": "#EEF3FA",
-    "hdr": "#0B5BAA"
-   }
-  },
-  {
-   "id": "kb-bank",
-   "name": "KB국민은행",
-   "group": "금융권",
-   "order": 11,
-   "segments": [
-    "전사",
-    "기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "건전성·규제"
-   ],
-   "theme": {
-    "ground": "#FBF7EA",
-    "hdr": "#FFBC00"
-   }
-  },
-  {
-   "id": "knia",
-   "name": "손해보험협회",
-   "group": "보험·협회",
-   "order": 21,
-   "segments": [
-    "전사",
-    "손해보험 산업",
-    "제도·감독",
-    "소비자보호",
-    "보험사기·안전",
-    "디지털·데이터"
-   ],
-   "theme": {
-    "ground": "#EEF1F6",
-    "hdr": "#1F3A6B"
+    "ground": "#EDF4F9",
+    "hdr": "#0A7FC2"
    }
   },
   {
    "id": "lges",
    "name": "LG에너지솔루션",
-   "group": "제조·배터리",
    "order": 2,
    "segments": [
     "전사",
@@ -74,9 +36,42 @@
    }
   },
   {
+   "id": "kb-bank",
+   "name": "KB국민은행",
+   "order": 11,
+   "segments": [
+    "전사",
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제"
+   ],
+   "theme": {
+    "ground": "#FBF7EA",
+    "hdr": "#FFBC00"
+   }
+  },
+  {
+   "id": "shinhan-bank",
+   "name": "신한은행",
+   "order": 12,
+   "segments": [
+    "전사",
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제"
+   ],
+   "theme": {
+    "ground": "#EEF2FD",
+    "hdr": "#0046FF"
+   }
+  },
+  {
    "id": "nh-bank",
    "name": "NH농협은행",
-   "group": "금융권",
    "order": 13,
    "segments": [
     "전사",
@@ -93,45 +88,25 @@
    }
   },
   {
-   "id": "posco-intl",
-   "name": "포스코인터내셔널",
-   "group": "종합상사",
-   "order": 1,
+   "id": "ibk",
+   "name": "IBK기업은행",
+   "order": 14,
    "segments": [
     "전사",
-    "철강",
-    "모빌리티",
-    "에너지",
-    "소재·희토류",
-    "식량·팜"
-   ],
-   "theme": {
-    "ground": "#EDF4F9",
-    "hdr": "#0A7FC2"
-   }
-  },
-  {
-   "id": "shinhan-bank",
-   "name": "신한은행",
-   "group": "금융권",
-   "order": 12,
-   "segments": [
-    "전사",
-    "기업금융",
+    "중소기업금융",
     "가계·리테일",
     "글로벌",
     "디지털·AI",
-    "건전성·규제"
+    "정책금융·건전성"
    ],
    "theme": {
-    "ground": "#EEF2FD",
-    "hdr": "#0046FF"
+    "ground": "#EEF3FA",
+    "hdr": "#0B5BAA"
    }
   },
   {
    "id": "woori-bank",
    "name": "우리은행",
-   "group": "금융권",
    "order": 15,
    "segments": [
     "전사",
@@ -144,6 +119,23 @@
    "theme": {
     "ground": "#EDF5FB",
     "hdr": "#0A82C8"
+   }
+  },
+  {
+   "id": "knia",
+   "name": "손해보험협회",
+   "order": 21,
+   "segments": [
+    "전사",
+    "손해보험 산업",
+    "제도·감독",
+    "소비자보호",
+    "보험사기·안전",
+    "디지털·데이터"
+   ],
+   "theme": {
+    "ground": "#EEF1F6",
+    "hdr": "#1F3A6B"
    }
   }
  ],
@@ -201,7 +193,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -257,7 +249,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -313,7 +305,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "lges": {
@@ -369,7 +361,7 @@
      "value": "35~40% (보조금 포함, 상향)"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -419,7 +411,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -475,7 +467,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -531,7 +523,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -581,11 +573,24 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-27T08:46:20Z",
+   "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-27T22:46:17Z",
+   "company": "ibk",
+   "date": "2026-12-27",
+   "important": false,
+   "segment": "전사",
+   "source": "뉴스저널리즘",
+   "summary": "KDB생명 이사회는 14일 산업은행 대상 1조원 규모 유상증자를 결정했고, 30일 납입 시 2024년 이후 누적 증자는 1조7990억원이 됩니다. 1~9월 당기순손실은 711억원으로 전년 동기 289억원의 두 배를 넘었습니다. 기업은행은 인수를 검토 중이나 확정된 사항은 없다는 입장입니다.",
+   "title": "KDB생명 1조원 유상증자 결정…1~9월 순손실 711억원, 매각 장기화",
+   "type": "news",
+   "url": "https://ngetnews.com/news/articleView.html?idxno=557286",
+   "_id": "n-20261227-ibk-kdblife-capital"
+  },
   {
    "addedAt": "2026-12-27T08:46:20Z",
    "company": "ibk",
@@ -624,6 +629,32 @@
    "type": "news",
    "url": "https://www.newspim.com/news/view/20261224000645",
    "_id": "n-20261227-kb-weeklyloan"
+  },
+  {
+   "addedAt": "2026-12-27T22:46:17Z",
+   "company": "knia",
+   "date": "2026-12-27",
+   "important": false,
+   "segment": "손해보험 산업",
+   "source": "뉴스저널리즘",
+   "summary": "신한금융지주는 10월 13일 롯데손보 지분 77.04%를 6933억원에 인수하기로 했고, 예금보험공사는 10월 7일 예별손보 지분을 오케이넥스트에 매각하는 계약을 체결했습니다. KDB생명은 1조원 규모 유상증자를 결정했으며 매각이 장기화되고 있습니다.",
+   "title": "[과제 남긴 보험사 2026①] 예별손보·롯데손보 매각 계약…KDB생명은 장기화",
+   "type": "news",
+   "url": "https://ngetnews.com/news/articleView.html?idxno=557286",
+   "_id": "n-20261227-knia-insurer-mna-review"
+  },
+  {
+   "addedAt": "2026-12-27T22:46:17Z",
+   "company": "knia",
+   "date": "2026-12-27",
+   "important": false,
+   "segment": "소비자보호",
+   "source": "파이낸셜뉴스",
+   "summary": "당국은 2027년 1분기부터 실손24에 미청구 보험금 조회 기능을 추가해 최근 3년간 카드 결제 내역과 한국신용정보원 청구 기록을 대조할 계획입니다(마이데이터 동의 필요). 5세대 전환 시 2027년 5월 22일까지 3년간 보험료 50% 할인, 할인특약 3종 선택 시 1세대 약 37%·2세대 약 27% 인하(당국 추산)가 함께 소개됐습니다.",
+   "title": "청구 깜빡한 실손보험금, 내년 1분기부터 실손24가 찾아준다",
+   "type": "news",
+   "url": "https://www.fnnews.com/news/202612271806475876",
+   "_id": "n-20261227-knia-silson24-unclaimed"
   },
   {
    "addedAt": "2026-12-27T08:46:20Z",
