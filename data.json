@@ -1,64 +1,27 @@
 {
- "generatedAt": "2026-12-27T23:37:35Z",
+ "generatedAt": "2026-12-28T02:34:48Z",
  "companies": [
   {
-   "id": "ibk",
-   "name": "IBK기업은행",
-   "group": "금융권",
-   "order": 14,
+   "group": "종합상사",
+   "name": "포스코인터내셔널",
+   "order": 1,
    "segments": [
     "전사",
-    "중소기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "정책금융·건전성"
+    "철강",
+    "모빌리티",
+    "에너지",
+    "소재·희토류",
+    "식량·팜"
    ],
    "theme": {
-    "ground": "#EEF3FA",
-    "hdr": "#0B5BAA"
-   }
+    "ground": "#EDF4F9",
+    "hdr": "#0A7FC2"
+   },
+   "id": "posco-intl"
   },
   {
-   "id": "kb-bank",
-   "name": "KB국민은행",
-   "group": "금융권",
-   "order": 11,
-   "segments": [
-    "전사",
-    "기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "건전성·규제"
-   ],
-   "theme": {
-    "ground": "#FBF7EA",
-    "hdr": "#FFBC00"
-   }
-  },
-  {
-   "id": "knia",
-   "name": "손해보험협회",
-   "group": "보험·협회",
-   "order": 21,
-   "segments": [
-    "전사",
-    "손해보험 산업",
-    "제도·감독",
-    "소비자보호",
-    "보험사기·안전",
-    "디지털·데이터"
-   ],
-   "theme": {
-    "ground": "#EEF1F6",
-    "hdr": "#1F3A6B"
-   }
-  },
-  {
-   "id": "lges",
-   "name": "LG에너지솔루션",
    "group": "제조·배터리",
+   "name": "LG에너지솔루션",
    "order": 2,
    "segments": [
     "전사",
@@ -71,12 +34,48 @@
    "theme": {
     "ground": "#FBEEF2",
     "hdr": "#A50034"
-   }
+   },
+   "id": "lges"
   },
   {
-   "id": "nh-bank",
-   "name": "NH농협은행",
    "group": "금융권",
+   "name": "KB국민은행",
+   "order": 11,
+   "segments": [
+    "전사",
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제"
+   ],
+   "theme": {
+    "ground": "#FBF7EA",
+    "hdr": "#FFBC00"
+   },
+   "id": "kb-bank"
+  },
+  {
+   "group": "금융권",
+   "name": "신한은행",
+   "order": 12,
+   "segments": [
+    "전사",
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제"
+   ],
+   "theme": {
+    "ground": "#EEF2FD",
+    "hdr": "#0046FF"
+   },
+   "id": "shinhan-bank"
+  },
+  {
+   "group": "금융권",
+   "name": "NH농협은행",
    "order": 13,
    "segments": [
     "전사",
@@ -90,48 +89,30 @@
    "theme": {
     "ground": "#EEF7F1",
     "hdr": "#00964F"
-   }
+   },
+   "id": "nh-bank"
   },
   {
-   "id": "posco-intl",
-   "name": "포스코인터내셔널",
-   "group": "종합상사",
-   "order": 1,
-   "segments": [
-    "전사",
-    "철강",
-    "모빌리티",
-    "에너지",
-    "소재·희토류",
-    "식량·팜"
-   ],
-   "theme": {
-    "ground": "#EDF4F9",
-    "hdr": "#0A7FC2"
-   }
-  },
-  {
-   "id": "shinhan-bank",
-   "name": "신한은행",
    "group": "금융권",
-   "order": 12,
+   "name": "IBK기업은행",
+   "order": 14,
    "segments": [
     "전사",
-    "기업금융",
+    "중소기업금융",
     "가계·리테일",
     "글로벌",
     "디지털·AI",
-    "건전성·규제"
+    "정책금융·건전성"
    ],
    "theme": {
-    "ground": "#EEF2FD",
-    "hdr": "#0046FF"
-   }
+    "ground": "#EEF3FA",
+    "hdr": "#0B5BAA"
+   },
+   "id": "ibk"
   },
   {
-   "id": "woori-bank",
-   "name": "우리은행",
    "group": "금융권",
+   "name": "우리은행",
    "order": 15,
    "segments": [
     "전사",
@@ -144,7 +125,45 @@
    "theme": {
     "ground": "#EDF5FB",
     "hdr": "#0A82C8"
-   }
+   },
+   "id": "woori-bank"
+  },
+  {
+   "group": "금융권",
+   "name": "Sh수협은행",
+   "order": 16,
+   "segments": [
+    "전사",
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제",
+    "해양수산·정책금융"
+   ],
+   "theme": {
+    "ground": "#ECF5F8",
+    "hdr": "#00639C"
+   },
+   "id": "suhyup-bank"
+  },
+  {
+   "group": "보험·협회",
+   "name": "손해보험협회",
+   "order": 21,
+   "segments": [
+    "전사",
+    "손해보험 산업",
+    "제도·감독",
+    "소비자보호",
+    "보험사기·안전",
+    "디지털·데이터"
+   ],
+   "theme": {
+    "ground": "#EEF1F6",
+    "hdr": "#1F3A6B"
+   },
+   "id": "knia"
   }
  ],
  "meta": {
@@ -534,6 +553,50 @@
    "lastUpdated": "2026-12-27T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
+  "suhyup-bank": {
+   "headline": "차기 행장 선임이 해를 넘겨 내년 1월 22일 6차 행추위에서 다시 논의됩니다(프라임경제 12/16). 집행부행장 6명은 모두 연임해 당분간 현 체제가 이어집니다(뉴스저널리즘 12/22).",
+   "headnote": "해양수산 특화금융을 지키면서 비은행 인수와 AI 전환으로 종합금융그룹을 준비하는 시기입니다. 정보보호·내부통제도 함께 답할 수 있어야 합니다.",
+   "keyNumbers": [
+    {
+     "label": "3분기 누적 세전 당기순이익(잠정)",
+     "source": "이코리아 10/30",
+     "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=88935",
+     "value": "2882억원 (전년比 +21억원)"
+    },
+    {
+     "label": "총자산(3분기 잠정)",
+     "source": "이코리아 10/30",
+     "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=88935",
+     "value": "69조2000억원 (작년 말比 +5조8000억원)"
+    },
+    {
+     "label": "대출 비중 기업 / 가계(9월 말 공시)",
+     "source": "서울파이낸스 12/1",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644537",
+     "value": "60.5% / 39.1%"
+    },
+    {
+     "label": "해양수산부문 대출(2025년 말)",
+     "source": "서울파이낸스 12/1",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644537",
+     "value": "12조60억원 (2021년 말比 +30.3%)"
+    },
+    {
+     "label": "BIS 총자본 / 보통주자본비율(2025년 말)",
+     "source": "뉴스프리존 12/21",
+     "url": "https://supple.kr/news/cmxwt3fon6foesz9umpo630r4",
+     "value": "19.8% / 16.7%"
+    },
+    {
+     "label": "생산적 금융 공급 계획(3년)",
+     "source": "알파경제 10/28",
+     "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=194934",
+     "value": "6조원 이상"
+    }
+   ],
+   "lastUpdated": "2026-12-28T02:33:42Z",
+   "schedule": "매일 07:45·17:45 자동 수집"
+  },
   "woori-bank": {
    "headline": "우리은행이 21일 기자간담회에서 기업여신 37개 절차 중 23개에 AI 에이전트를 적용하고 기업 대출 실행 기간을 평균 10영업일에서 6영업일로 줄이겠다고 밝혔습니다(주간한국 12/21). 18일 조직개편으로 영업추진그룹 신설·연금신탁그룹 격상을 단행했습니다(데일리안 12/18).",
    "headnote": "글로벌 부문 지원자에게는 인도네시아·캄보디아 법인 정상화와 싱가포르 지역본부·역외 원화거래 등 새 성장축을 함께 설명할 수 있는지가 핵심 화두입니다.",
@@ -593,7 +656,7 @@
    "important": false,
    "segment": "전사",
    "source": "뉴스저널리즘",
-   "summary": "KDB생명 이사회는 14일 산업은행 대상 1조원 규모 유상증자를 결정했고, 30일 납입 시 2024년 이후 누적 증자는 1조7990억원이 됩니다. 1~9월 당기순손실은 711억원으로 전년 동기 289억원의 두 배를 넘었습니다. 기업은행은 인수를 검토 중이나 확정된 사항은 없다는 입장입니다.",
+   "summary": "KDB생명 이사회는 14일 산업은행 대상 1조원 규모 유상증자를 결정했고, 30일 납입 시 2024년 이후 누적 증자는 1조7990억원이 됩니다. 1~9월 당기순손실은 711억원으로 전년 동기 289억원의 두 배를 넘었습니다.",
    "title": "KDB생명 1조원 유상증자 결정…1~9월 순손실 711억원, 매각 장기화",
    "type": "news",
    "url": "https://ngetnews.com/news/articleView.html?idxno=557286",
@@ -1809,6 +1872,19 @@
    "_id": "n-20261222-sh-productive-finance-council"
   },
   {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-22",
+   "important": false,
+   "segment": "전사",
+   "source": "뉴스저널리즘",
+   "summary": "행장 인선이 이어지는 가운데 집행부행장 6명이 모두 연임했습니다. 21일 임기가 끝난 김혜곤(IT그룹)·오미석(리스크관리그룹) 부행장도 각각 1년, 2년 연임이 결정됐습니다.",
+   "title": "수협은행 집행부행장 6명 전원 연임…당분간 현 체제 유지",
+   "type": "news",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=557301",
+   "_id": "n-20261222-suhyup-vp-renewal"
+  },
+  {
    "addedAt": "2026-12-22T08:46:48Z",
    "company": "woori-bank",
    "date": "2026-12-22",
@@ -2171,6 +2247,19 @@
    "type": "news",
    "url": "https://supple.kr/news/cmxwe35m8sbs5sz9u04krprh1",
    "_id": "n-20261221-sh-soho-delinquency"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-21",
+   "important": true,
+   "segment": "건전성·규제",
+   "source": "뉴스프리존(서플)",
+   "summary": "한국신용평가 자료 기준 결산배당금은 2023년 800억원에서 2025년 620억원으로 조정됐고, 2027년 중앙회 출자 한도는 3000억원입니다. BIS 총자본비율은 2025년 말 19.8%, 보통주자본비율은 16.7%로 1년 전(15.3%, 12.3%)보다 올랐습니다.",
+   "title": "수협은행 배당 줄이고 중앙회는 출자 확대…2027년 출자 한도 3000억원",
+   "type": "news",
+   "url": "https://supple.kr/news/cmxwt3fon6foesz9umpo630r4",
+   "_id": "n-20261221-suhyup-dividend-capital"
   },
   {
    "addedAt": "2026-12-21T08:46:37Z",
@@ -3159,6 +3248,19 @@
    "type": "news",
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006864",
    "_id": "n-20261216-sh-sollink-minor"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-16",
+   "important": true,
+   "segment": "전사",
+   "source": "프라임경제",
+   "summary": "후보는 신학기 현 행장과 이형주 금융정보분석원장 2명으로 압축됐고, 위원 5명 중 4명 이상이 찬성해야 최종 추천됩니다. 수협은행은 2027년 관계 기관과 행추위 규정·정관 개정을 추진할 계획입니다.",
+   "title": "차기 행장 선임 해 넘겨…내년 1월 22일 6차 행추위에서 재논의",
+   "type": "news",
+   "url": "https://www.newsprime.co.kr/news/article/?no=759383",
+   "_id": "n-20261216-suhyup-ceo-6th"
   },
   {
    "addedAt": "2026-12-16T08:46:30Z",
@@ -5670,6 +5772,58 @@
    "_id": "n-20261201-sh-soltravel-yearend"
   },
   {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-01",
+   "important": true,
+   "segment": "전사",
+   "source": "서울파이낸스",
+   "summary": "은행계정 총자산은 2016년 말 27조6635억원에서 올해 9월 말 69조1982억원으로 150.1% 늘었습니다. 대출 중 기업 비중은 76.6%에서 60.5%로, 가계 비중은 22.9%에서 39.1%로 바뀌었습니다.",
+   "title": "출범 10년 수협은행, 총자산 27조→69조원…가계여신 증가율이 기업 웃돌아",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644537",
+   "_id": "n-20261201-suhyup-10y-assets"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-01",
+   "important": false,
+   "segment": "전사",
+   "source": "리드경제",
+   "summary": "1일 송파구 본사에서 열린 기념식에서 총자산 70조원 시대와 AI 혁신, 종합금융그룹 전환 방향을 밝혔습니다. 지난 10년간 1조원이 넘는 공적자금을 상환하고 자산운용사를 인수했습니다.",
+   "title": "수협은행 출범 10주년 기념식…AI 혁신·종합금융그룹 전환 제시",
+   "type": "news",
+   "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11648",
+   "_id": "n-20261201-suhyup-10y-ceremony"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-01",
+   "important": false,
+   "segment": "전사",
+   "source": "블로터",
+   "summary": "신학기 행장의 임기는 11월 17일 끝났고 후임 선임 전까지 직무를 이어갑니다. 행추위는 정부 측 3명과 수협중앙회 측 2명으로 구성되며 4명 이상이 동의해야 합니다.",
+   "title": "수협은행장 5차 행추위도 결론 유보…정부 3명·중앙회 2명 구조",
+   "type": "news",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680150",
+   "_id": "n-20261201-suhyup-ceo-5th"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-01",
+   "important": true,
+   "segment": "해양수산·정책금융",
+   "source": "서울파이낸스",
+   "summary": "한국신용평가 집계 기준 해양수산부문 대출은 2021년 말 9조2130억원에서 2025년 말 12조60억원으로 30.3% 늘었습니다. 특화금융 잔액은 2023년 말 7880억원에서 2025년 말 6743억원으로 14.4% 조정됐습니다.",
+   "title": "해양수산부문 대출 12조60억원으로 확대…특화금융 잔액은 조정",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644537",
+   "_id": "n-20261201-suhyup-marine-loans"
+  },
+  {
    "addedAt": "2026-12-01T08:45:33Z",
    "company": "woori-bank",
    "date": "2026-12-01",
@@ -5837,6 +5991,19 @@
    "type": "news",
    "url": "https://www.thevaluenews.co.kr/news/203840",
    "_id": "n-20261130-sh-pension-fee-medical-loan"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-11-30",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "인더스트리뉴스",
+   "summary": "12월 1일부터 선착순 2000좌를 판매하는 1년 만기 자유적립식 적금으로 월 최대 20만원까지 넣을 수 있습니다. 모두의그린카드 이용 실적에 따른 리워드를 더하면 최고 연 10.0% 혜택을 제공합니다.",
+   "title": "출범 10주년 특판 'Sh플러스알파적금' 2000좌…기본 연 4.5%, 최고 연 5.0%",
+   "type": "news",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90448",
+   "_id": "n-20261130-suhyup-10y-savings"
   },
   {
    "addedAt": "2026-11-30T08:45:39Z",
@@ -6201,6 +6368,19 @@
    "type": "news",
    "url": "https://www.fnnews.com/news/202611271116008665",
    "_id": "n-20261127-pi-us301-15cap"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-11-27",
+   "important": true,
+   "segment": "건전성·규제",
+   "source": "전자신문",
+   "summary": "11월 26일 유출을 확인해 금융감독원에 보고했습니다. 유출 항목에는 대출정보·신용정보·주소 등이 포함됐으며, 신한·KB국민·하나·BNK부산은행에 이어 다섯 번째 사례입니다.",
+   "title": "수협은행 정보보호 강화 과제…해킹으로 고객 54명 정보 유출 확인",
+   "type": "news",
+   "url": "https://www.etnews.com/20261127000149",
+   "_id": "n-20261127-suhyup-security"
   },
   {
    "addedAt": "2026-11-28T08:46:12Z",
@@ -6877,6 +7057,19 @@
    "type": "news",
    "url": "https://www.newspim.com/news/view/20261124001371",
    "_id": "n-20261124-sh-super-thanks"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-11-24",
+   "important": true,
+   "segment": "디지털·AI",
+   "source": "지디넷코리아",
+   "summary": "조직의 지식과 데이터를 연결하는 통합 AI 플랫폼을 24일 발표했습니다. 첫 기능은 답변의 출처를 함께 보여주는 생성형 AI 업무지식 챗봇입니다.",
+   "title": "통합 AI 플랫폼 'AIRO(아이로)' 공개…첫 기능은 업무지식 챗봇",
+   "type": "news",
+   "url": "https://zdnet.co.kr/view/?no=20261124104815",
+   "_id": "n-20261124-suhyup-airo-launch"
   },
   {
    "addedAt": "2026-11-23T08:46:19Z",
@@ -8330,6 +8523,19 @@
    "_id": "n-20261112-knia-db-q3"
   },
   {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-11-12",
+   "important": true,
+   "segment": "전사",
+   "source": "MTN",
+   "summary": "11일 이사회가 약 3000억원 규모 증자 예산이 담긴 2027년 사업계획을 의결했습니다. 재원은 수협중앙회가 마련해 증권사·캐피탈사 인수에 쓸 계획이며, 상상인증권 예상 인수가는 2000억원 안팎으로 보도됐습니다.",
+   "title": "비은행 M&A 위해 약 3000억원 증자 추진…이사회서 2027년 사업계획 의결",
+   "type": "news",
+   "url": "https://news.mtn.co.kr/article/2026111215412359870",
+   "_id": "n-20261112-suhyup-capital-3000"
+  },
+  {
    "addedAt": "2026-11-16T01:11:20Z",
    "company": "kb-bank",
    "date": "2026-11-11",
@@ -8393,6 +8599,32 @@
    "type": "news",
    "url": "https://www.newspim.com/news/view/20261111000947",
    "_id": "n-20261111-sh-ncsi-first"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-11-11",
+   "important": false,
+   "segment": "전사",
+   "source": "이투데이",
+   "summary": "행추위가 11일 4차 회의에서 최종 후보를 정하지 못해 12월 1일 다시 논의하기로 했습니다. 해양수산부 장관은 국정감사에서 2027년 공적자금 상환 종료 이후 행추위 구조를 개선할 필요가 있다고 밝혔습니다.",
+   "title": "차기 행장 후보 추천 네 번째 유보…추천 구조 개선 의견도",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2647006",
+   "_id": "n-20261111-suhyup-ceo-4th"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-11-11",
+   "important": false,
+   "segment": "글로벌",
+   "source": "글로벌이코노믹",
+   "summary": "수호아이오가 주도하는 국경 간 외화 송금 실증에 참여합니다. 1단계는 국내 결제가 중심이었고 2단계는 파티오르 기반 국제 송금을 다룹니다.",
+   "title": "글로벌 예금토큰 국제 송금 실증 '프로젝트 남산 2단계' 참여",
+   "type": "news",
+   "url": "https://www.g-enews.com/article/Finance/2026/11/202611111526529458bb91c46fcd_1",
+   "_id": "n-20261111-suhyup-deposit-token"
   },
   {
    "addedAt": "2026-11-14T09:20:00Z",
@@ -8754,6 +8986,32 @@
    "type": "news",
    "url": "https://shinhangroup.com/kr/archive/press/detail/1004",
    "_id": "n-20261030-sh-aerospace-mou"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-10-30",
+   "important": false,
+   "segment": "디지털·AI",
+   "source": "파이낸셜뉴스",
+   "summary": "계좌번호를 촬영하거나 연락처를 골라 이체하는 기능을 추가했습니다. 11월에는 자동이체 등록 개선과 실물 외국인등록증 본인확인 추가를 예고했습니다.",
+   "title": "모바일뱅킹 '파트너뱅크' 개편…계좌번호 촬영·연락처 이체 도입",
+   "type": "news",
+   "url": "https://www.fnnews.com/news/202610300937089343",
+   "_id": "n-20261030-suhyup-partnerbank"
+  },
+  {
+   "addedAt": "2026-12-28T02:33:42Z",
+   "company": "suhyup-bank",
+   "date": "2026-10-30",
+   "important": true,
+   "segment": "전사",
+   "source": "이코리아",
+   "summary": "3분기 잠정 실적 기준 총자산은 69조2000억원으로 지난해 말보다 5조8000억원 늘었습니다. 자회사 Sh수협자산운용의 세전 당기순이익은 40억원으로 전년 동기보다 50억원 늘었습니다.",
+   "title": "수협은행 3분기 누적 세전 당기순이익 2882억원…전년 대비 21억원 증가",
+   "type": "news",
+   "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=88935",
+   "_id": "n-20261030-suhyup-q3-results"
   },
   {
    "addedAt": "2026-11-16T01:11:20Z",
@@ -12242,6 +12500,180 @@
    "updated": "2026-12-21",
    "_id": "steel-us-tariff",
    "company": "posco-intl"
+  },
+  {
+   "angle": "'AI를 써 봤다'보다 결과를 어떻게 검증했고 팀에 어떻게 정착시켰는지를 말하세요.",
+   "company": "suhyup-bank",
+   "detail": "11월 24일 통합 AI 플랫폼 AIRO(아이로)를 발표했고 첫 기능은 출처를 보여주는 업무지식 챗봇입니다. 모바일뱅킹 파트너뱅크를 개편했고 예금토큰 국제 송금 실증에도 참여합니다.",
+   "impact": "현업 직원이 AI 결과를 확인하고 업무에 정착시키는 역량이 중요해집니다.",
+   "order": 5,
+   "segment": "디지털·AI",
+   "sources": [
+    {
+     "date": "2026-11-24",
+     "name": "지디넷코리아",
+     "url": "https://zdnet.co.kr/view/?no=20261124104815"
+    },
+    {
+     "date": "2026-11-11",
+     "name": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Finance/2026/11/202611111526529458bb91c46fcd_1"
+    },
+    {
+     "date": "2026-10-30",
+     "name": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202610300937089343"
+    }
+   ],
+   "status": "도입 단계",
+   "title": "통합 AI 플랫폼 'AIRO'와 디지털 전환",
+   "updated": "2026-12-28",
+   "_id": "suhyup-ai"
+  },
+  {
+   "angle": "인선 결과를 평가하기보다 수협중앙회 자회사이자 정부가 함께 관여하는 은행의 지배구조를 이해하고 있다는 정도로 짧게 답하는 편이 안전합니다.",
+   "company": "suhyup-bank",
+   "detail": "행추위가 다섯 차례 회의에서 최종 후보를 정하지 못해 내년 1월 22일 6차 회의를 엽니다. 위원은 정부 측 3명, 수협중앙회 측 2명이며 4명 이상이 찬성해야 합니다. 신학기 행장의 임기는 11월 17일 끝났고 후임 선임 전까지 직무를 이어갑니다. 집행부행장 6명은 모두 연임했습니다.",
+   "impact": "비은행 인수처럼 큰 의사결정의 속도가 인선 결과에 영향을 받을 수 있습니다.",
+   "order": 1,
+   "segment": "전사",
+   "sources": [
+    {
+     "date": "2026-12-22",
+     "name": "뉴스저널리즘",
+     "url": "https://www.ngetnews.com/news/articleView.html?idxno=557301"
+    },
+    {
+     "date": "2026-12-16",
+     "name": "프라임경제",
+     "url": "https://www.newsprime.co.kr/news/article/?no=759383"
+    },
+    {
+     "date": "2026-12-01",
+     "name": "블로터",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=680150"
+    }
+   ],
+   "status": "1월 22일 재논의",
+   "title": "차기 행장 인선과 경영 연속성",
+   "updated": "2026-12-28",
+   "_id": "suhyup-ceo"
+  },
+  {
+   "angle": "사건을 비판하지 말고, 거래 상대를 확인하고 민감 정보를 분리해 다룬 본인의 업무 습관으로 답하세요.",
+   "company": "suhyup-bank",
+   "detail": "11월 26일 해킹으로 고객 54명의 정보 유출을 확인해 금융감독원에 보고했습니다. 3월에는 고객확인의무와 관련해 금융정보분석원에서 10억원의 과태료를 부과받았습니다.",
+   "impact": "정보보호와 자금세탁방지 절차가 영업 현장까지 정착하는지가 신뢰 회복의 기준입니다.",
+   "order": 6,
+   "segment": "건전성·규제",
+   "sources": [
+    {
+     "date": "2026-12-01",
+     "name": "블로터",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=680150"
+    },
+    {
+     "date": "2026-11-27",
+     "name": "전자신문",
+     "url": "https://www.etnews.com/20261127000149"
+    }
+   ],
+   "status": "강화 과제",
+   "title": "정보보호와 고객확인의무 강화 과제",
+   "updated": "2026-12-28",
+   "_id": "suhyup-control"
+  },
+  {
+   "angle": "신규 거래처를 어떻게 찾고 어떤 기준으로 거래를 결정했는지 실제 사례로 보여주세요.",
+   "company": "suhyup-bank",
+   "detail": "2016년 말 이후 기업여신은 81.0%, 가계여신은 291.1% 늘어 대출 중 기업 비중이 76.6%에서 60.5%로 낮아졌습니다. 3분기 누적 세전 당기순이익은 2882억원으로 전년보다 0.7% 늘었습니다.",
+   "impact": "가계대출 관리 기조가 이어지면 우량 중소기업 발굴이 성장의 관건이 됩니다(추정).",
+   "order": 4,
+   "segment": "기업금융",
+   "sources": [
+    {
+     "date": "2026-12-01",
+     "name": "서울파이낸스",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644537"
+    },
+    {
+     "date": "2026-10-30",
+     "name": "이코리아",
+     "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=88935"
+    }
+   ],
+   "status": "점검",
+   "title": "가계 비중이 커진 대출 구조와 기업금융 강화",
+   "updated": "2026-12-28",
+   "_id": "suhyup-loanmix"
+  },
+  {
+   "angle": "수산업을 '어업인 지원'으로만 말하지 말고 어획·가공·유통·수출로 이어지는 B2B 공급망으로 보고 자금 수요를 설명하면 차별화됩니다.",
+   "company": "suhyup-bank",
+   "detail": "3년간 6조원 이상의 생산적 금융을 공급할 계획이며 해양수산·선박금융·스마트어업에서 각각 2000억~4000억원 순증을 목표로 잡았습니다. 해양수산부문 대출은 2025년 말 12조60억원입니다. 산업은행과 해상풍력 금융지원, 신용보증기금과 비대면 보증 협약도 맺었습니다.",
+   "impact": "다른 은행과 구분되는 정체성입니다. 다만 특화금융 잔액은 2년간 14.4% 줄어 상품 활성화가 과제입니다.",
+   "order": 3,
+   "segment": "해양수산·정책금융",
+   "sources": [
+    {
+     "date": "2026-12-01",
+     "name": "서울파이낸스",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644537"
+    },
+    {
+     "date": "2026-10-28",
+     "name": "알파경제",
+     "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=194934"
+    },
+    {
+     "date": "2026-09-06",
+     "name": "FETV",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=309649"
+    },
+    {
+     "date": "2026-08-25",
+     "name": "디지털타임스",
+     "url": "https://www.dt.co.kr/article/12079978"
+    },
+    {
+     "date": "2026-07-23",
+     "name": "아주경제",
+     "url": "https://www.ajunews.com/view/20260723100008499"
+    }
+   ],
+   "status": "확대",
+   "title": "해양수산 특화금융과 생산적 금융 6조원 공급",
+   "updated": "2026-12-28",
+   "_id": "suhyup-marine"
+  },
+  {
+   "angle": "'은행이 증권·캐피탈을 갖추면 기업 고객에게 무엇을 더 해줄 수 있는가'를 거래처 관점에서 답하도록 준비하세요.",
+   "company": "suhyup-bank",
+   "detail": "자산운용사(현 Sh수협자산운용)를 인수했고 8월에는 상상인증권 지분 인수를 협의 중이라고 밝혔습니다. 11월 11일 이사회가 약 3000억원 증자 예산이 담긴 2027년 사업계획을 의결했으며, 증권사와 캐피탈사 인수에 쓸 계획입니다.",
+   "impact": "은행 이자이익에 집중된 수익원을 넓히는 과정이며, 수협중앙회의 출자 여력과 감독당국 승인이 변수입니다.",
+   "order": 2,
+   "segment": "전사",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "name": "뉴스프리존(서플)",
+     "url": "https://supple.kr/news/cmxwt3fon6foesz9umpo630r4"
+    },
+    {
+     "date": "2026-11-12",
+     "name": "MTN",
+     "url": "https://news.mtn.co.kr/article/2026111215412359870"
+    },
+    {
+     "date": "2026-08-07",
+     "name": "시사저널e",
+     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=422936"
+    }
+   ],
+   "status": "추진 중",
+   "title": "비은행 인수와 종합금융그룹 전환",
+   "updated": "2026-12-28",
+   "_id": "suhyup-nonbank"
   },
   {
    "angle": "글로벌·기업금융 지원자라면 신용장·수출 서류 검토 자동화가 고객 비용(서류 불일치 수수료)과 직결된다는 점, 그리고 본인의 업무 자동화 경험을 '절차 분해→자동화→검증' 순서로 설명하기.",
