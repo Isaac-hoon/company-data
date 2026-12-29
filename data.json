@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:37:38Z",
+ "generatedAt": "2026-12-29T08:46:19Z",
  "companies": [
   {
    "id": "ibk",
@@ -220,7 +220,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -276,7 +276,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -332,7 +332,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "lges": {
@@ -388,7 +388,7 @@
      "value": "35~40% (보조금 포함, 상향)"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -438,7 +438,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -494,7 +494,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -550,7 +550,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "suhyup-bank": {
@@ -594,7 +594,7 @@
      "value": "6조원 이상"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -644,11 +644,141 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-28T22:46:35Z",
+   "lastUpdated": "2026-12-29T08:46:19Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "kb-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "이데일리",
+   "summary": "11월 5대 은행 평균 가계 예대금리차(정책서민금융 제외)는 1.248%p로 석 달 만에 확대됐습니다. 평균 가계대출 금리는 4.980%(전월 4.838%)이며 국민은행 예대금리차는 1.05%p였습니다.",
+   "title": "5대 은행 가계 예대금리차 1.248%p로 석 달 만에 확대…국민은행 1.05%p",
+   "type": "news",
+   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04519846645683440",
+   "_id": "n-20261229-kb-loan-spread"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "knia",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "손해보험 산업",
+   "source": "보험저널",
+   "summary": "연말 배당락일인 29일 보험 관련 14개 종목 중 6개 상승, 7개 하락했습니다. 현대해상 4만4450원(-5.83%), 삼성화재 60만2000원(-0.17%), DB손해보험 17만8200원(-0.06%)이었습니다.",
+   "title": "29일 보험주 배당락일 혼조…현대해상 5.83%↓·삼성화재 60만2000원",
+   "type": "news",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34739",
+   "_id": "n-20261229-knia-ins-stocks-1229"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "knia",
+   "date": "2026-12-29",
+   "important": true,
+   "segment": "제도·감독",
+   "source": "아주경제",
+   "summary": "금융당국이 2027년 1월 시행되는 판매수수료 4년 분급제 준비 상황을 29일 생보사, 30일 손보사와 점검합니다. 4년간 유지수수료는 월 계약체결비용의 1.5% 이내, GA 공통비는 월 0.4% 이내이며, 28일 기준 수수료 규정을 GA에 보낸 원수사는 3~4곳이었습니다.",
+   "title": "금융당국, 생·손보사 소집해 보험수수료 4년 분급제 최종 점검",
+   "type": "news",
+   "url": "https://www.ajunews.com/view/20261229150746039",
+   "_id": "n-20261229-knia-installment-final-check"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "lges",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "북미·정책",
+   "source": "비즈한국",
+   "summary": "LG에너지솔루션은 10월 9일 미국 에너지부에 전력망 관련 규제 의견서를 제출했습니다. 미국 내 5개 주 7개 제조시설, 2030년까지 누적 투자 약 280억 달러(약 37조 원)를 예상하며, 에너지부 규칙 초안은 12월 23일 나왔습니다.",
+   "title": "LG엔솔, 美 에너지부에 \"배터리 셀 규제하고 소재는 빼달라\" 의견서",
+   "type": "news",
+   "url": "https://bizhankook.com/articles/lg-energy-solution-us-grid-regulation-input.html",
+   "_id": "n-20261229-lges-doe-comment"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "lges",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "EV 배터리",
+   "source": "잡포스트",
+   "summary": "이스즈 EV 배터리 공급계약 금액이 3805억7086만원(2022년 말 연결 매출의 1.5%)으로 공개됐고 계약 종료일은 12월 31일입니다. 주가는 15시 6분 기준 35만2500원(3.07%↑)이었습니다.",
+   "title": "LG엔솔 35만2500원…이스즈 EV 배터리 공급계약 금액 3805억원 공개",
+   "type": "news",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248408",
+   "_id": "n-20261229-lges-isuzu-amount"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "nh-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "이데일리",
+   "summary": "11월 5대 은행 평균 가계 예대금리차는 1.248%p로 석 달 만에 확대됐습니다. 농협은행은 1.69%p로 5대 은행 중 가장 컸으며 가계대출 금리 4.98%, 저축성수신 금리 3.29%였습니다.",
+   "title": "5대 은행 가계 예대금리차 1.248%p로 확대…농협은행 1.69%p로 최대",
+   "type": "news",
+   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04519846645683440",
+   "_id": "n-20261229-nh-loan-spread"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "posco-intl",
+   "date": "2026-12-29",
+   "important": true,
+   "segment": "에너지",
+   "source": "한국경제",
+   "summary": "하나증권은 투자의견 매수·목표주가 10만5000원을 유지했습니다. 인수가는 1억2000만달러(정산에 따라 변동 가능)이며, 1단계는 2029년부터 연 900억입방피트 PNG 판매, 2단계는 2034년부터 연 390만톤 LNG 생산이 전망됩니다.",
+   "title": "하나증권 \"포스코인터, 인니 가스전 인수로 LNG 사업 강화\"…목표가 10만5000원",
+   "type": "news",
+   "url": "https://www.hankyung.com/article/2026122972056",
+   "_id": "n-20261229-pi-hana-andaman"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "posco-intl",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "전사",
+   "source": "매일일보",
+   "summary": "미래에셋증권은 목표가 11만원을 유지했습니다. 인수가와 1단계 개발비를 합한 총투자 약 5971억원은 시가총액 9조3770억원의 약 6.4%이며, 내년 영업이익 1조6460억원(14.8% 증가)·예상 배당수익률 6.0%를 전망했습니다.",
+   "title": "미래에셋證 \"포스코인터, 인니 가스전으로 장기 성장동력 확보\"…목표가 11만원",
+   "type": "news",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2036391",
+   "_id": "n-20261229-pi-mirae-target"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "이데일리",
+   "summary": "11월 5대 은행 평균 가계 예대금리차는 1.248%p로 석 달 만에 확대됐습니다. 신한은행은 예대금리차 1.25%p, 가계대출 금리 5.10%로 하나은행(5.16%)과 함께 5%를 넘었습니다.",
+   "title": "5대 은행 가계 예대금리차 1.248%p로 확대…신한은행 대출금리 5.10%",
+   "type": "news",
+   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04519846645683440",
+   "_id": "n-20261229-sh-loan-spread"
+  },
+  {
+   "addedAt": "2026-12-29T08:46:19Z",
+   "company": "woori-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "이데일리",
+   "summary": "11월 5대 은행 평균 가계 예대금리차는 1.248%p로 석 달 만에 확대됐습니다. 우리은행은 0.90%p로 5대 은행 중 유일하게 1%p 미만이었습니다.",
+   "title": "5대 은행 가계 예대금리차 1.248%p로 확대…우리은행 0.90%p로 최저",
+   "type": "news",
+   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04519846645683440",
+   "_id": "n-20261229-wr-loan-spread"
+  },
   {
    "addedAt": "2026-12-28T08:46:15Z",
    "company": "posco-intl",
