@@ -1,64 +1,26 @@
 {
- "generatedAt": "2026-12-29T09:37:33Z",
+ "generatedAt": "2026-12-29T22:46:17Z",
  "companies": [
   {
-   "id": "ibk",
-   "name": "IBK기업은행",
-   "group": "금융권",
-   "order": 14,
+   "id": "posco-intl",
+   "name": "포스코인터내셔널",
+   "order": 1,
    "segments": [
     "전사",
-    "중소기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "정책금융·건전성"
+    "철강",
+    "모빌리티",
+    "에너지",
+    "소재·희토류",
+    "식량·팜"
    ],
    "theme": {
-    "ground": "#EEF3FA",
-    "hdr": "#0B5BAA"
-   }
-  },
-  {
-   "id": "kb-bank",
-   "name": "KB국민은행",
-   "group": "금융권",
-   "order": 11,
-   "segments": [
-    "전사",
-    "기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "건전성·규제"
-   ],
-   "theme": {
-    "ground": "#FBF7EA",
-    "hdr": "#FFBC00"
-   }
-  },
-  {
-   "id": "knia",
-   "name": "손해보험협회",
-   "group": "보험·협회",
-   "order": 21,
-   "segments": [
-    "전사",
-    "손해보험 산업",
-    "제도·감독",
-    "소비자보호",
-    "보험사기·안전",
-    "디지털·데이터"
-   ],
-   "theme": {
-    "ground": "#EEF1F6",
-    "hdr": "#1F3A6B"
+    "ground": "#EDF4F9",
+    "hdr": "#0A7FC2"
    }
   },
   {
    "id": "lges",
    "name": "LG에너지솔루션",
-   "group": "제조·배터리",
    "order": 2,
    "segments": [
     "전사",
@@ -74,9 +36,42 @@
    }
   },
   {
+   "id": "kb-bank",
+   "name": "KB국민은행",
+   "order": 11,
+   "segments": [
+    "전사",
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제"
+   ],
+   "theme": {
+    "ground": "#FBF7EA",
+    "hdr": "#FFBC00"
+   }
+  },
+  {
+   "id": "shinhan-bank",
+   "name": "신한은행",
+   "order": 12,
+   "segments": [
+    "전사",
+    "기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "건전성·규제"
+   ],
+   "theme": {
+    "ground": "#EEF2FD",
+    "hdr": "#0046FF"
+   }
+  },
+  {
    "id": "nh-bank",
    "name": "NH농협은행",
-   "group": "금융권",
    "order": 13,
    "segments": [
     "전사",
@@ -93,28 +88,26 @@
    }
   },
   {
-   "id": "posco-intl",
-   "name": "포스코인터내셔널",
-   "group": "종합상사",
-   "order": 1,
+   "id": "ibk",
+   "name": "IBK기업은행",
+   "order": 14,
    "segments": [
     "전사",
-    "철강",
-    "모빌리티",
-    "에너지",
-    "소재·희토류",
-    "식량·팜"
+    "중소기업금융",
+    "가계·리테일",
+    "글로벌",
+    "디지털·AI",
+    "정책금융·건전성"
    ],
    "theme": {
-    "ground": "#EDF4F9",
-    "hdr": "#0A7FC2"
+    "ground": "#EEF3FA",
+    "hdr": "#0B5BAA"
    }
   },
   {
-   "id": "shinhan-bank",
-   "name": "신한은행",
-   "group": "금융권",
-   "order": 12,
+   "id": "woori-bank",
+   "name": "우리은행",
+   "order": 15,
    "segments": [
     "전사",
     "기업금융",
@@ -124,14 +117,13 @@
     "건전성·규제"
    ],
    "theme": {
-    "ground": "#EEF2FD",
-    "hdr": "#0046FF"
+    "ground": "#EDF5FB",
+    "hdr": "#0A82C8"
    }
   },
   {
    "id": "suhyup-bank",
    "name": "Sh수협은행",
-   "group": "금융권",
    "order": 16,
    "segments": [
     "전사",
@@ -148,21 +140,20 @@
    }
   },
   {
-   "id": "woori-bank",
-   "name": "우리은행",
-   "group": "금융권",
-   "order": 15,
+   "id": "knia",
+   "name": "손해보험협회",
+   "order": 21,
    "segments": [
     "전사",
-    "기업금융",
-    "가계·리테일",
-    "글로벌",
-    "디지털·AI",
-    "건전성·규제"
+    "손해보험 산업",
+    "제도·감독",
+    "소비자보호",
+    "보험사기·안전",
+    "디지털·데이터"
    ],
    "theme": {
-    "ground": "#EDF5FB",
-    "hdr": "#0A82C8"
+    "ground": "#EEF1F6",
+    "hdr": "#1F3A6B"
    }
   }
  ],
@@ -220,7 +211,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -276,7 +267,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -332,7 +323,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "lges": {
@@ -388,7 +379,7 @@
      "value": "35~40% (보조금 포함, 상향)"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -438,7 +429,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -494,7 +485,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -550,7 +541,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "suhyup-bank": {
@@ -594,7 +585,7 @@
      "value": "6조원 이상"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -644,11 +635,37 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-29T08:46:19Z",
+   "lastUpdated": "2026-12-29T22:46:17Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "ibk",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "중소기업금융",
+   "source": "이투데이",
+   "summary": "은행연합회 공시 기준 8~10월 중소기업 신용대출 5등급 평균금리는 기업은행 연 7.42%로 5대 은행 평균 5.46%보다 1.96%p 높았습니다. 반면 7~10등급은 기업은행 8.33%로 5대 은행 10.43%보다 2.10%p 낮았습니다.",
+   "title": "포용금융 앞세운 기업은행…'허리 중기' 신용대출 금리 경쟁력 과제",
+   "type": "news",
+   "url": "https://www.etoday.co.kr/news/view/2666032",
+   "_id": "n-20261229-ibk-sme-rate"
+  },
+  {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "kb-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "뉴데일리",
+   "summary": "5대 은행 정책성대출 제외 가계대출 잔액은 23일 기준 652조2196억원으로 지난해 말보다 8조3381억원 늘었습니다. 시중은행 2곳이 연간 목표를 약 6300억원·3700억원 초과한 것으로 알려졌으며, 당국은 초과분의 100~110%를 이듬해 한도에서 차감한 바 있습니다.",
+   "title": "해 바뀌어도 이어지는 총량 규제…올해 초과분이 내년 대출 문턱 좌우",
+   "type": "news",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950137.html",
+   "_id": "n-20261229-kb-loan-cap"
+  },
   {
    "addedAt": "2026-12-29T08:46:19Z",
    "company": "kb-bank",
@@ -661,6 +678,19 @@
    "type": "news",
    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04519846645683440",
    "_id": "n-20261229-kb-loan-spread"
+  },
+  {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "knia",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "손해보험 산업",
+   "source": "뉴스핌",
+   "summary": "해약환급금준비금 완화로 보험업계 준비금이 67조7000억원에서 28조8000억원으로 38조9000억원 줄어든다(3분기 말 기준)는 분석입니다. 리포트는 현대해상 DPS를 올해 2800원, 내년 3300원, 2028년 3400원으로 전망했습니다.",
+   "title": "\"보험株 배당 재개 기대…지속 가능성은 현대해상 우위\"",
+   "type": "news",
+   "url": "https://www.newspim.com/news/view/20261229000132",
+   "_id": "n-20261229-knia-dividend"
   },
   {
    "addedAt": "2026-12-29T08:46:19Z",
@@ -715,6 +745,19 @@
    "_id": "n-20261229-lges-isuzu-amount"
   },
   {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "nh-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "뉴데일리",
+   "summary": "5대 은행 정책성대출 제외 가계대출 잔액은 23일 기준 652조2196억원으로 지난해 말보다 8조3381억원 늘었습니다. 당국은 연간 목표 초과분의 100~110%를 이듬해 한도에서 차감한 바 있어, 올해 실적이 은행별 내년 대출 여력을 좌우할 전망입니다.",
+   "title": "해 바뀌어도 이어지는 총량 규제…올해 초과분이 내년 대출 문턱 좌우",
+   "type": "news",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950137.html",
+   "_id": "n-20261229-nh-loan-cap"
+  },
+  {
    "addedAt": "2026-12-29T08:46:19Z",
    "company": "nh-bank",
    "date": "2026-12-29",
@@ -754,6 +797,32 @@
    "_id": "n-20261229-pi-mirae-target"
   },
   {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "posco-intl",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "에너지",
+   "source": "파이낸셜뉴스",
+   "summary": "신한투자증권은 29일 투자의견 '매수', 목표주가 8만2000원을 유지했습니다. 인니 북수마트라 해상 광구의 발견 가스자원량 4.4Tcf 중 회사 몫은 1.3Tcf이며, 인수가 포함 투자비 4억4200만달러, 1·2단계 합산 2029년부터 22년간 연평균 영업이익 1억3200만달러가 기대된다고 분석했습니다.",
+   "title": "신한투자證 \"포스코인터, 美 이어 인니 가스전 확보\"…목표가 8만2000원",
+   "type": "news",
+   "url": "https://www.fnnews.com/news/202612290858033017",
+   "_id": "n-20261229-pi-shinhan-target"
+  },
+  {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "뉴데일리",
+   "summary": "5대 은행 정책성대출 제외 가계대출 잔액은 23일 기준 652조2196억원으로 지난해 말보다 8조3381억원 늘었습니다. 5대 은행 연간 순증 목표는 4조3400억원에서 7조1319억원으로 확대됐고, 초과분은 이듬해 한도에서 100~110% 차감된 전례가 있습니다.",
+   "title": "해 바뀌어도 이어지는 총량 규제…올해 초과분이 내년 대출 문턱 좌우",
+   "type": "news",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950137.html",
+   "_id": "n-20261229-sh-loan-cap"
+  },
+  {
    "addedAt": "2026-12-29T08:46:19Z",
    "company": "shinhan-bank",
    "date": "2026-12-29",
@@ -765,6 +834,32 @@
    "type": "news",
    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04519846645683440",
    "_id": "n-20261229-sh-loan-spread"
+  },
+  {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "전사",
+   "source": "디지털데일리",
+   "summary": "Sh수협은행이 29일 2027년 상반기 정기인사를 단행했습니다. IT개발부장·홍보실장·여신기획부장과 서초종합금융본부장 등 본부·영업 조직 책임자를 새로 배치했습니다.",
+   "title": "Sh수협은행, 2027년 상반기 정기인사 단행",
+   "type": "news",
+   "url": "https://www.ddaily.co.kr/page/view/2026122918351909564",
+   "_id": "n-20261229-suhyup-hr"
+  },
+  {
+   "addedAt": "2026-12-29T22:46:17Z",
+   "company": "woori-bank",
+   "date": "2026-12-29",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "뉴데일리",
+   "summary": "5대 은행 정책성대출 제외 가계대출 잔액은 23일 기준 652조2196억원으로 지난해 말보다 8조3381억원 늘었습니다. 5대 은행 연간 순증 목표는 7조1319억원으로 확대됐고, 연내 약 2조2776억원의 공급 여력이 남은 것으로 계산됐습니다.",
+   "title": "해 바뀌어도 이어지는 총량 규제…올해 초과분이 내년 대출 문턱 좌우",
+   "type": "news",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950137.html",
+   "_id": "n-20261229-woori-loan-cap"
   },
   {
    "addedAt": "2026-12-29T08:46:19Z",
