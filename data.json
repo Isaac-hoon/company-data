@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:37:40Z",
+ "generatedAt": "2026-12-31T22:46:15Z",
  "companies": [
   {
    "id": "ibk",
@@ -220,7 +220,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -276,7 +276,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -332,7 +332,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "lges": {
@@ -388,7 +388,7 @@
      "value": "35~40% (보조금 포함, 상향)"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -438,7 +438,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -494,7 +494,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -550,7 +550,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "suhyup-bank": {
@@ -594,7 +594,7 @@
      "value": "6조원 이상"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -644,11 +644,50 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2026-12-31T08:46:27Z",
+   "lastUpdated": "2026-12-31T22:46:15Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "woori-bank",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "세계일보",
+   "summary": "우리은행은 1월 1일부터 신용대출·마이너스통장 한도를 연소득 이내로 확대하고 대출 갈아타기를 재개, 1월 4일부터 비대면 대출을 다시 취급. 영업점별 부동산 금융상품 월별 판매 한도는 10억원에서 30억원으로 확대.",
+   "title": "우리은행, 대출 갈아타기·비대면 대출 재개…영업점 부동산 판매한도 30억원",
+   "type": "news",
+   "url": "https://www.segye.com/newsView/20261231510253",
+   "_id": "n-20270101-wr-loan-reopen"
+  },
+  {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "ibk",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "정책금융·건전성",
+   "source": "서울파이낸스",
+   "summary": "2027년 4월부터 은행 영업점 개점 시간이 오전 9시에서 9시30분으로 늦춰지며 폐점은 오후 4시 유지(세부 운영은 은행별 상이). 2027년 정책서민금융은 약 207만명에게 3조7,000억원을 공급하며 햇살론 공급 6조2,000억원, 청년기회자금(1회 최대 500만원, 최대 연 4%)을 도입.",
+   "title": "새해 바뀌는 금융: 4월부터 은행 개점 9시30분…정책서민금융 3조7천억원",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
+   "_id": "n-20261231-ibk-branch-hours"
+  },
+  {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "kb-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울파이낸스",
+   "summary": "2027년 4월부터 은행 영업점 개점 시간이 오전 9시에서 9시30분으로 늦춰지며 폐점은 오후 4시 유지(세부 운영은 은행별 상이). 1월 1일부터 1주택자 전세대출 보증비율이 수도권·규제지역 70%, 그 외 80%로 각 10%p 하향. 국민은행은 1월 4일부터 모기지보험 연계·타행 대환 주담대를 재개하고 주택구입자금 한도 3억원은 유지.",
+   "title": "새해 바뀌는 금융: 4월부터 은행 개점 9시30분…1주택자 전세대출 보증 축소",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
+   "_id": "n-20261231-kb-branch-hours"
+  },
   {
    "addedAt": "2026-12-31T08:46:27Z",
    "company": "kb-bank",
@@ -689,6 +728,19 @@
    "_id": "n-20261231-knia-newyear-2027"
   },
   {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "lges",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "전사",
+   "source": "잡포스트",
+   "summary": "12월 30일 종가 365,000원으로 전 거래일 대비 10,500원(2.96%) 상승, 장중 고가 372,000원. 거래대금 1,090억 1,500만 원. 12월 17일 공시한 이스즈자동차 배터리 공급계약 금액은 약 3,806억 원.",
+   "title": "LG에너지솔루션 36만5,000원…연말 2.96% 상승",
+   "type": "news",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248938",
+   "_id": "n-20261231-lges-close-365k"
+  },
+  {
    "addedAt": "2026-12-31T08:46:27Z",
    "company": "lges",
    "date": "2026-12-31",
@@ -715,6 +767,19 @@
    "_id": "n-20261231-lges-us-ess-shift"
   },
   {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "nh-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울파이낸스",
+   "summary": "2027년 4월부터 은행 영업점 개점 시간이 오전 9시에서 9시30분으로 늦춰지며 폐점은 오후 4시 유지(세부 운영은 은행별 상이). 농협 등 상호금융은 2027년부터 일부 고소득 신규 예탁자의 이자소득세율이 5%에서 9%로 조정되며, 총급여 7,000만원 이하·요건 충족 조합원은 2028년까지 기존 혜택 유지.",
+   "title": "새해 바뀌는 금융: 4월부터 은행 개점 9시30분…상호금융 이자소득세 조정",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
+   "_id": "n-20261231-nh-branch-hours"
+  },
+  {
    "addedAt": "2026-12-31T08:46:27Z",
    "company": "nh-bank",
    "date": "2026-12-31",
@@ -726,6 +791,19 @@
    "type": "news",
    "url": "https://www.hankyung.com/article/2026123139231",
    "_id": "n-20261231-nh-prepay-fee"
+  },
+  {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울파이낸스",
+   "summary": "2027년 4월부터 은행 영업점 개점 시간이 오전 9시에서 9시30분으로 늦춰지며 폐점은 오후 4시 유지(세부 운영은 은행별 상이). 1월 1일부터 1주택자 전세대출 보증비율이 수도권·규제지역 70%, 그 외 80%로 각 10%p 하향. DSR 산정 시 소득 증가율 20% 초과면 최근 2개년, 30% 초과면 3개년 평균소득 적용.",
+   "title": "새해 바뀌는 금융: 4월부터 은행 개점 9시30분…1주택자 전세대출 보증 축소",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
+   "_id": "n-20261231-sh-branch-hours"
   },
   {
    "addedAt": "2026-12-31T08:46:27Z",
@@ -741,6 +819,19 @@
    "_id": "n-20261231-sh-credit-limit"
   },
   {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울파이낸스",
+   "summary": "2027년 4월부터 은행 영업점 개점 시간이 오전 9시에서 9시30분으로 늦춰지며 폐점은 오후 4시 유지(세부 운영은 은행별 상이). 수협 등 상호금융은 2027년부터 일부 고소득 신규 예탁자의 이자소득세율이 5%에서 9%로 조정되며, 총급여 7,000만원 이하·요건 충족 조합원은 2028년까지 기존 혜택 유지.",
+   "title": "새해 바뀌는 금융: 4월부터 은행 개점 9시30분…상호금융 이자소득세 조정",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
+   "_id": "n-20261231-suhyup-branch-hours"
+  },
+  {
    "addedAt": "2026-12-31T08:46:27Z",
    "company": "woori-bank",
    "date": "2026-12-31",
@@ -752,6 +843,32 @@
    "type": "news",
    "url": "https://www.g-enews.com/article/Economy/2026/12/202612311523056247cd0bfacc1c_1",
    "_id": "n-20261231-woori-credit-limit"
+  },
+  {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "woori-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "가계·리테일",
+   "source": "서울파이낸스",
+   "summary": "2027년 4월부터 은행 영업점 개점 시간이 오전 9시에서 9시30분으로 늦춰지며 폐점은 오후 4시 유지(세부 운영은 은행별 상이). 1월 1일부터 1주택자 전세대출 보증비율이 수도권·규제지역 70%, 그 외 80%로 각 10%p 하향. 원·달러 매매기준율은 1월 1일부터 TWAP 방식으로 변경.",
+   "title": "새해 바뀌는 금융: 4월부터 은행 개점 9시30분…1주택자 전세대출 보증 축소",
+   "type": "news",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
+   "_id": "n-20261231-wr-branch-hours"
+  },
+  {
+   "addedAt": "2026-12-31T22:46:15Z",
+   "company": "posco-intl",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "에너지",
+   "source": "알파경제 TV",
+   "summary": "인니 안다만 가스전 인수·1단계 개발에 4억4,200만 달러(약 5,900억 원)를 투입하고 2029년 11월부터 가스 공급 계획. 1·2단계 합산 2029년부터 22년간 연평균 영업이익 1억3,200만 달러 목표. 2027년 영업이익 1조6천억 원대·ROE 13%는 증권사 전망(대신증권 1조6,020억 원, 미래에셋증권 1조6,461억 원).",
+   "title": "포스코인터, 27년에도 주목해야만 하는 이유 [기업평판 영상]",
+   "type": "video",
+   "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=206320",
+   "_id": "v-20261231-pi-alphabiz-2027"
   },
   {
    "addedAt": "2026-12-30T22:46:28Z",
