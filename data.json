@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:37:43Z",
+ "generatedAt": "2027-01-02T08:46:26Z",
  "companies": [
   {
    "id": "ibk",
@@ -220,7 +220,7 @@
      "value": "11.48%"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "kb-bank": {
@@ -276,7 +276,7 @@
      "value": "0.41% (전년 0.54% 대비 -0.13%p, 6월 말 0.37% 대비 +0.04%p)"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "knia": {
@@ -332,7 +332,7 @@
      "value": "47.7% (5만340곳, 연말 목표 80~90%)"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "lges": {
@@ -388,7 +388,7 @@
      "value": "35~40% (보조금 포함, 상향)"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "nh-bank": {
@@ -438,7 +438,7 @@
      "value": "380명"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "shinhan-bank": {
@@ -494,7 +494,7 @@
      "value": "0.42%"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "posco-intl": {
@@ -550,7 +550,7 @@
      "value": "133만㎘"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "suhyup-bank": {
@@ -594,7 +594,7 @@
      "value": "6조원 이상"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   },
   "woori-bank": {
@@ -644,11 +644,154 @@
      "value": "34조7000억원 (5년 목표 90조원의 38.5%)"
     }
    ],
-   "lastUpdated": "2027-01-01T22:46:25Z",
+   "lastUpdated": "2027-01-02T08:46:26Z",
    "schedule": "매일 07:45·17:45 자동 수집"
   }
  },
  "items": [
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "ibk",
+   "date": "2027-01-02",
+   "important": false,
+   "segment": "정책금융·건전성",
+   "source": "스트레이트뉴스",
+   "summary": "한국신용평가는 2일 2027년 산업전망에서 은행 산업을 '중립적', 신용등급 전망을 '안정적'으로 제시했습니다. 14개 일반은행의 대손충당금 적립률은 2023년 말 229.9%에서 2026년 9월 132.4%로 낮아졌습니다.",
+   "title": "한신평 2027 산업전망: 은행 '중립적'·신용등급 전망 '안정적'",
+   "type": "news",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319084",
+   "_id": "n-20270102-ibk-kisrating-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "kb-bank",
+   "date": "2027-01-02",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "스트레이트뉴스",
+   "summary": "한국신용평가는 2일 2027년 산업전망에서 은행 산업을 '중립적', 신용등급 전망을 '안정적'으로 제시했습니다. 14개 일반은행의 대손충당금 적립률은 2023년 말 229.9%에서 2026년 9월 132.4%로 낮아졌습니다.",
+   "title": "한신평 2027 산업전망: 은행 '중립적'·신용등급 전망 '안정적'",
+   "type": "news",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319084",
+   "_id": "n-20270102-kb-kisrating-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "knia",
+   "date": "2027-01-02",
+   "important": false,
+   "segment": "손해보험 산업",
+   "source": "스트레이트뉴스",
+   "summary": "한국신용평가는 2일 2027년 산업전망에서 은행·생보·손보·캐피탈을 '중립적', 카드·저축은행을 '비우호적'으로 봤고 6개 업종 모두 등급 전망은 '안정적'입니다. 2026년 3분기 누적 손보 원수보험료는 약 105조원으로 13.4% 늘었습니다.",
+   "title": "한신평 2027 산업전망: 손보 '중립적'·신용등급 전망 '안정적'",
+   "type": "news",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319084",
+   "_id": "n-20270102-knia-kisrating-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "nh-bank",
+   "date": "2027-01-02",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "스트레이트뉴스",
+   "summary": "한국신용평가는 2일 2027년 산업전망에서 은행 산업을 '중립적', 신용등급 전망을 '안정적'으로 제시했습니다. 14개 일반은행의 대손충당금 적립률은 2023년 말 229.9%에서 2026년 9월 132.4%로 낮아졌습니다.",
+   "title": "한신평 2027 산업전망: 은행 '중립적'·신용등급 전망 '안정적'",
+   "type": "news",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319084",
+   "_id": "n-20270102-nh-kisrating-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "shinhan-bank",
+   "date": "2027-01-02",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "스트레이트뉴스",
+   "summary": "한국신용평가는 2일 2027년 산업전망에서 은행 산업을 '중립적', 신용등급 전망을 '안정적'으로 제시했습니다. 14개 일반은행의 대손충당금 적립률은 2023년 말 229.9%에서 2026년 9월 132.4%로 낮아졌습니다.",
+   "title": "한신평 2027 산업전망: 은행 '중립적'·신용등급 전망 '안정적'",
+   "type": "news",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319084",
+   "_id": "n-20270102-sh-kisrating-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "suhyup-bank",
+   "date": "2027-01-02",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "스트레이트뉴스",
+   "summary": "한국신용평가는 2일 2027년 산업전망에서 은행 산업을 '중립적', 신용등급 전망을 '안정적'으로 제시했습니다. 14개 일반은행의 대손충당금 적립률은 2023년 말 229.9%에서 2026년 9월 132.4%로 낮아졌습니다.",
+   "title": "한신평 2027 산업전망: 은행 '중립적'·신용등급 전망 '안정적'",
+   "type": "news",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319084",
+   "_id": "n-20270102-suhyup-kisrating-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "woori-bank",
+   "date": "2027-01-02",
+   "important": false,
+   "segment": "건전성·규제",
+   "source": "스트레이트뉴스",
+   "summary": "한국신용평가는 2일 2027년 산업전망에서 은행 산업을 '중립적', 신용등급 전망을 '안정적'으로 제시했습니다. 14개 일반은행의 대손충당금 적립률은 2023년 말 229.9%에서 2026년 9월 132.4%로 낮아졌습니다.",
+   "title": "한신평 2027 산업전망: 은행 '중립적'·신용등급 전망 '안정적'",
+   "type": "news",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319084",
+   "_id": "n-20270102-wr-kisrating-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "kb-bank",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "전사",
+   "source": "시대신문",
+   "summary": "5대 은행의 2026년 1~3분기 이자이익은 48조4000억원으로 8.2% 늘었고 비이자이익은 5조9000억원으로 12.9% 조정됐습니다. 국민은행은 서기원 행장(1972년생)이 취임했고 디지털 조직을 AI·디지털영업그룹으로 통합했습니다.",
+   "title": "자산관리·AI 수익 확대…5대 은행장 새해 승부수",
+   "type": "news",
+   "url": "https://www.sidae.com/article/2026123112525315973",
+   "_id": "n-20270101-kb-5banks-ceo"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "knia",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "손해보험 산업",
+   "source": "직썰",
+   "summary": "보험연구원은 2027년 수입보험료를 299조원(성장률 3.5%)으로 전망했고, 손보 원수보험료는 4.5% 증가로 내다봤습니다. 금감원 집계 1~9월 손보사 순이익은 6조5209억원(0.9% 증가)이며, 판매수수료 분급제와 기본자본 지급여력비율 50% 기준이 올해부터 적용됩니다(전망 포함).",
+   "title": "[2027 전망] 성장 둔화·규제 강화…보험업계 '내실 경쟁' 본격화",
+   "type": "news",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=159200",
+   "_id": "n-20270101-knia-2027-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "lges",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "북미·정책",
+   "source": "글로벌이코노믹",
+   "summary": "BNEF에 따르면 2026년 배터리 팩 평균가격은 kWh당 117달러로 5% 올랐고, 중국 ESS 턴키 비용은 kWh당 75달러로 미국의 약 3분의 1 수준입니다. LG에너지솔루션은 2027년 말까지 북미 ESS 생산능력 70GWh 이상을 계획하며, 2026년 9월 말 ESS 수주잔고는 160GWh입니다.",
+   "title": "[전망 2027] K배터리 ESS 반등…중국보다 3배 높은 미국 원가가 관문",
+   "type": "news",
+   "url": "https://www.g-enews.com/article/World/2026/12/2026123121152331532bd56fbc3c_1",
+   "_id": "n-20270101-lges-bnef-ess-cost"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "nh-bank",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "전사",
+   "source": "시대신문",
+   "summary": "5대 은행의 2026년 1~3분기 이자이익은 48조4000억원으로 8.2% 늘었고 비이자이익은 5조9000억원으로 12.9% 조정됐습니다. 농협은행은 강태영 행장이 연임했으며 기업금융 성장과 디지털 전문성이 배경으로 거론됐습니다.",
+   "title": "자산관리·AI 수익 확대…5대 은행장 새해 승부수",
+   "type": "news",
+   "url": "https://www.sidae.com/article/2026123112525315973",
+   "_id": "n-20270101-nh-5banks-ceo"
+  },
   {
    "addedAt": "2027-01-01T22:46:25Z",
    "company": "nh-bank",
@@ -676,6 +819,32 @@
    "_id": "n-20270101-pi-export-2026-steel"
   },
   {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "posco-intl",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "철강",
+   "source": "한국아이닷컴(데일리한국)",
+   "summary": "한국철강협회 집계로 철강재 내수 판매량 3615만톤·생산량 7656만톤(1~10월)으로 전년 대비 각각 2.7%·2.6% 늘었으나 2021년 대비로는 18.4%·9% 낮은 수준입니다. 포스코 광양 전기로는 약 6000억원을 들여 250만톤 규모로 짓고 고로 대비 탄소배출을 약 75% 줄인다고 보도됐습니다.",
+   "title": "[2027 전망] 철강 불황 장기화…현지화·고부가 재편이 화두",
+   "type": "news",
+   "url": "https://www.hankooki.com/news/articleView.html?idxno=351936",
+   "_id": "n-20270101-pi-steel-2027-outlook"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "shinhan-bank",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "전사",
+   "source": "시대신문",
+   "summary": "5대 은행의 2026년 1~3분기 이자이익은 48조4000억원으로 8.2% 늘었고 비이자이익은 5조9000억원으로 12.9% 조정됐습니다. 신한은행 김정남 행장은 'AI 네이티브 뱅크' 전환을 제시했습니다.",
+   "title": "자산관리·AI 수익 확대…5대 은행장 새해 승부수",
+   "type": "news",
+   "url": "https://www.sidae.com/article/2026123112525315973",
+   "_id": "n-20270101-sh-5banks-ceo"
+  },
+  {
    "addedAt": "2027-01-01T08:46:28Z",
    "company": "shinhan-bank",
    "date": "2027-01-01",
@@ -687,6 +856,19 @@
    "type": "news",
    "url": "https://www.thepowernews.co.kr/view.php?ud=202701011238229074de3f0aa1be_7",
    "_id": "n-20270101-sh-kim-inaug"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "woori-bank",
+   "date": "2027-01-01",
+   "important": false,
+   "segment": "전사",
+   "source": "시대신문",
+   "summary": "5대 은행의 2026년 1~3분기 이자이익은 48조4000억원으로 8.2% 늘었고 비이자이익은 5조9000억원으로 12.9% 조정됐습니다. 우리은행은 정진완 행장이 연임했고 개인·WM 그룹을 고객자산관리그룹으로 통합했습니다.",
+   "title": "자산관리·AI 수익 확대…5대 은행장 새해 승부수",
+   "type": "news",
+   "url": "https://www.sidae.com/article/2026123112525315973",
+   "_id": "n-20270101-wr-5banks-ceo"
   },
   {
    "addedAt": "2026-12-31T22:46:15Z",
@@ -715,6 +897,19 @@
    "_id": "n-20261231-ibk-branch-hours"
   },
   {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "ibk",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "전사",
+   "source": "머니투데이",
+   "summary": "박종복 은행연합회장은 31일 신년사에서 자금조달 비용 상승과 경쟁 심화를 짚으며 생산적 금융 확대, 안정적 수익 기반, 건전성 관리 강화를 주문했습니다. 국민성장펀드·생산적 금융 ISA를 언급하고 협회의 정보보호 체계 점검도 제시했습니다.",
+   "title": "박종복 은행연합회장 2027 신년사…생산적 금융 확대·건전성 관리 강화 주문",
+   "type": "news",
+   "url": "https://www.mt.co.kr/finance/2026/12/31/2026123109552097272",
+   "_id": "n-20261231-ibk-kfb-newyear"
+  },
+  {
    "addedAt": "2027-01-01T08:46:28Z",
    "company": "ibk",
    "date": "2026-12-31",
@@ -739,6 +934,19 @@
    "type": "news",
    "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
    "_id": "n-20261231-kb-branch-hours"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "kb-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "전사",
+   "source": "머니투데이",
+   "summary": "박종복 은행연합회장은 31일 신년사에서 자금조달 비용 상승과 경쟁 심화를 짚으며 생산적 금융 확대, 안정적 수익 기반, 건전성 관리 강화를 주문했습니다. 국민성장펀드·생산적 금융 ISA를 언급하고 협회의 정보보호 체계 점검도 제시했습니다.",
+   "title": "박종복 은행연합회장 2027 신년사…생산적 금융 확대·건전성 관리 강화 주문",
+   "type": "news",
+   "url": "https://www.mt.co.kr/finance/2026/12/31/2026123109552097272",
+   "_id": "n-20261231-kb-kfb-newyear"
   },
   {
    "addedAt": "2026-12-31T08:46:27Z",
@@ -858,6 +1066,19 @@
    "_id": "n-20261231-nh-branch-hours"
   },
   {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "nh-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "전사",
+   "source": "머니투데이",
+   "summary": "박종복 은행연합회장은 31일 신년사에서 자금조달 비용 상승과 경쟁 심화를 짚으며 생산적 금융 확대, 안정적 수익 기반, 건전성 관리 강화를 주문했습니다. 국민성장펀드·생산적 금융 ISA를 언급하고 협회의 정보보호 체계 점검도 제시했습니다.",
+   "title": "박종복 은행연합회장 2027 신년사…생산적 금융 확대·건전성 관리 강화 주문",
+   "type": "news",
+   "url": "https://www.mt.co.kr/finance/2026/12/31/2026123109552097272",
+   "_id": "n-20261231-nh-kfb-newyear"
+  },
+  {
    "addedAt": "2026-12-31T08:46:27Z",
    "company": "nh-bank",
    "date": "2026-12-31",
@@ -897,6 +1118,19 @@
    "_id": "n-20261231-sh-credit-limit"
   },
   {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "shinhan-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "전사",
+   "source": "머니투데이",
+   "summary": "박종복 은행연합회장은 31일 신년사에서 자금조달 비용 상승과 경쟁 심화를 짚으며 생산적 금융 확대, 안정적 수익 기반, 건전성 관리 강화를 주문했습니다. 국민성장펀드·생산적 금융 ISA를 언급하고 협회의 정보보호 체계 점검도 제시했습니다.",
+   "title": "박종복 은행연합회장 2027 신년사…생산적 금융 확대·건전성 관리 강화 주문",
+   "type": "news",
+   "url": "https://www.mt.co.kr/finance/2026/12/31/2026123109552097272",
+   "_id": "n-20261231-sh-kfb-newyear"
+  },
+  {
    "addedAt": "2026-12-31T22:46:15Z",
    "company": "suhyup-bank",
    "date": "2026-12-31",
@@ -908,6 +1142,19 @@
    "type": "news",
    "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
    "_id": "n-20261231-suhyup-branch-hours"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "suhyup-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "전사",
+   "source": "머니투데이",
+   "summary": "박종복 은행연합회장은 31일 신년사에서 자금조달 비용 상승과 경쟁 심화를 짚으며 생산적 금융 확대, 안정적 수익 기반, 건전성 관리 강화를 주문했습니다. 국민성장펀드·생산적 금융 ISA를 언급하고 협회의 정보보호 체계 점검도 제시했습니다.",
+   "title": "박종복 은행연합회장 2027 신년사…생산적 금융 확대·건전성 관리 강화 주문",
+   "type": "news",
+   "url": "https://www.mt.co.kr/finance/2026/12/31/2026123109552097272",
+   "_id": "n-20261231-suhyup-kfb-newyear"
   },
   {
    "addedAt": "2027-01-01T08:46:28Z",
@@ -947,6 +1194,19 @@
    "type": "news",
    "url": "https://www.seoulfn.com/news/articleView.html?idxno=647412",
    "_id": "n-20261231-wr-branch-hours"
+  },
+  {
+   "addedAt": "2027-01-02T08:46:26Z",
+   "company": "woori-bank",
+   "date": "2026-12-31",
+   "important": false,
+   "segment": "전사",
+   "source": "머니투데이",
+   "summary": "박종복 은행연합회장은 31일 신년사에서 자금조달 비용 상승과 경쟁 심화를 짚으며 생산적 금융 확대, 안정적 수익 기반, 건전성 관리 강화를 주문했습니다. 국민성장펀드·생산적 금융 ISA를 언급하고 협회의 정보보호 체계 점검도 제시했습니다.",
+   "title": "박종복 은행연합회장 2027 신년사…생산적 금융 확대·건전성 관리 강화 주문",
+   "type": "news",
+   "url": "https://www.mt.co.kr/finance/2026/12/31/2026123109552097272",
+   "_id": "n-20261231-wr-kfb-newyear"
   },
   {
    "addedAt": "2026-12-31T22:46:15Z",
